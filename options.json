@@ -1,0 +1,1581 @@
+{
+  "role": [
+    {
+      "id": "reviewer",
+      "refs": [
+        "A4",
+        "O"
+      ],
+      "labels": [
+        "Рецензент",
+        "Reviewer",
+        "Рецензент"
+      ]
+    },
+    {
+      "id": "project_lead",
+      "refs": [
+        "A8",
+        "N",
+        "O"
+      ],
+      "labels": [
+        "Руководитель проекта",
+        "Project lead",
+        "Керівник проєкту"
+      ]
+    },
+    {
+      "id": "participant",
+      "refs": [],
+      "labels": [
+        "Участник",
+        "Participant",
+        "Учасник"
+      ]
+    },
+    {
+      "id": "author",
+      "refs": [
+        "A6",
+        "N",
+        "O"
+      ],
+      "labels": [
+        "Автор",
+        "Author",
+        "Автор"
+      ]
+    },
+    {
+      "id": "speaker",
+      "refs": [
+        "N"
+      ],
+      "labels": [
+        "Докладчик",
+        "Speaker",
+        "Доповідач"
+      ]
+    },
+    {
+      "id": "award_recipient",
+      "refs": [
+        "A1",
+        "O"
+      ],
+      "labels": [
+        "Лауреат",
+        "Award recipient",
+        "Лауреат"
+      ]
+    },
+    {
+      "id": "technical_director",
+      "refs": [
+        "A8",
+        "O"
+      ],
+      "labels": [
+        "Технический директор",
+        "Technical director",
+        "Технічний директор"
+      ]
+    },
+    {
+      "id": "engineer",
+      "refs": [
+        "N",
+        "O"
+      ],
+      "labels": [
+        "Инженер",
+        "Engineer",
+        "Інженер"
+      ]
+    },
+    {
+      "id": "team_award_delegate",
+      "labels": [
+        "Представитель команды на вручении награды",
+        "Team representative at the award ceremony",
+        "Представник команди на врученні нагороди"
+      ],
+      "refs": [
+        "A1"
+      ]
+    },
+    {
+      "id": "association_fellow",
+      "labels": [
+        "Избранный член ассоциации (Fellow)",
+        "Elected fellow of an association",
+        "Обраний член асоціації (Fellow)"
+      ],
+      "refs": [
+        "A2",
+        "O"
+      ]
+    },
+    {
+      "id": "profile_subject",
+      "labels": [
+        "Герой статьи о своей работе",
+        "Person profiled for their work",
+        "Герой статті про власну роботу"
+      ],
+      "refs": [
+        "A3",
+        "O"
+      ]
+    },
+    {
+      "id": "broadcast_guest",
+      "labels": [
+        "Гость передачи о своей работе",
+        "Guest on a show about their work",
+        "Гість програми про власну роботу"
+      ],
+      "refs": [
+        "A3",
+        "O"
+      ]
+    },
+    {
+      "id": "competition_judge",
+      "labels": [
+        "Член жюри конкурса",
+        "Competition judge",
+        "Член журі конкурсу"
+      ],
+      "refs": [
+        "A4",
+        "O"
+      ]
+    },
+    {
+      "id": "conference_selector",
+      "labels": [
+        "Эксперт по отбору докладов на конференцию",
+        "Conference paper selection panelist",
+        "Експерт із відбору доповідей на конференцію"
+      ],
+      "refs": [
+        "A4",
+        "O"
+      ]
+    },
+    {
+      "id": "dissertation_examiner",
+      "labels": [
+        "Член комиссии на защите диссертации",
+        "Doctoral dissertation examiner",
+        "Член ради із захисту дисертації"
+      ],
+      "refs": [
+        "A4",
+        "O"
+      ]
+    },
+    {
+      "id": "grant_evaluator",
+      "labels": [
+        "Эксперт по оценке заявок на грант",
+        "Grant proposal evaluator",
+        "Експерт з оцінювання грантових заявок"
+      ],
+      "refs": [
+        "A4",
+        "O"
+      ]
+    },
+    {
+      "id": "patent_inventor",
+      "labels": [
+        "Изобретатель, указанный в патенте",
+        "Inventor named on a patent",
+        "Винахідник, зазначений у патенті"
+      ],
+      "refs": [
+        "A5",
+        "N",
+        "O"
+      ]
+    },
+    {
+      "id": "method_developer",
+      "labels": [
+        "Разработчик нового метода",
+        "Developer of a new method",
+        "Розробник нового методу"
+      ],
+      "refs": [
+        "A5",
+        "N",
+        "O"
+      ]
+    },
+    {
+      "id": "technology_licensor",
+      "labels": [
+        "Разработчик, выдавший лицензию на технологию",
+        "Developer who licensed out a technology",
+        "Розробник, який надав ліцензію на технологію"
+      ],
+      "refs": [
+        "A5",
+        "N",
+        "O"
+      ]
+    },
+    {
+      "id": "code_contributor",
+      "labels": [
+        "Разработчик, добавивший код в репозиторий",
+        "Code contributor to a repository",
+        "Розробник, який додав код до репозиторію"
+      ],
+      "refs": [
+        "O"
+      ]
+    },
+    {
+      "id": "paper_coauthor",
+      "labels": [
+        "Соавтор научной статьи",
+        "Co-author of a scholarly article",
+        "Співавтор наукової статті"
+      ],
+      "refs": [
+        "A6",
+        "O"
+      ]
+    },
+    {
+      "id": "exhibiting_artist",
+      "labels": [
+        "Художник, выставивший свои работы",
+        "Artist exhibiting their own work",
+        "Митець, який виставив власні роботи"
+      ],
+      "refs": [
+        "A7"
+      ]
+    },
+    {
+      "id": "department_head",
+      "labels": [
+        "Руководитель подразделения",
+        "Department head",
+        "Керівник підрозділу"
+      ],
+      "refs": [
+        "A8",
+        "O"
+      ]
+    },
+    {
+      "id": "strategy_committee_member",
+      "labels": [
+        "Член комитета по стратегии",
+        "Strategy committee member",
+        "Член комітету зі стратегії"
+      ],
+      "refs": [
+        "A8",
+        "O"
+      ]
+    },
+    {
+      "id": "grant_principal_investigator",
+      "labels": [
+        "Руководитель исследования по гранту",
+        "Principal investigator on a grant",
+        "Керівник дослідження за грантом"
+      ],
+      "refs": [
+        "A8",
+        "N",
+        "O"
+      ]
+    },
+    {
+      "id": "startup_cofounder",
+      "labels": [
+        "Сооснователь стартапа",
+        "Startup co-founder",
+        "Співзасновник стартапу"
+      ],
+      "refs": [
+        "A8",
+        "N",
+        "O"
+      ]
+    },
+    {
+      "id": "salaried_employee",
+      "labels": [
+        "Сотрудник на окладе",
+        "Salaried employee",
+        "Працівник на окладі"
+      ],
+      "refs": [
+        "A9",
+        "O"
+      ]
+    },
+    {
+      "id": "paid_contractor",
+      "labels": [
+        "Исполнитель по договору с гонораром",
+        "Contractor paid a fee",
+        "Виконавець за договором із гонораром"
+      ],
+      "refs": [
+        "A9",
+        "O"
+      ]
+    },
+    {
+      "id": "album_performer",
+      "labels": [
+        "Исполнитель, записавший альбом",
+        "Artist who recorded an album",
+        "Виконавець, який записав альбом"
+      ],
+      "refs": [
+        "A10",
+        "O"
+      ]
+    },
+    {
+      "id": "film_lead",
+      "labels": [
+        "Исполнитель главной роли в фильме",
+        "Lead actor in a film",
+        "Виконавець головної ролі у фільмі"
+      ],
+      "refs": [
+        "A10",
+        "O"
+      ]
+    },
+    {
+      "id": "concert_soloist",
+      "labels": [
+        "Солист на концерте",
+        "Concert soloist",
+        "Соліст на концерті"
+      ],
+      "refs": [
+        "A10",
+        "O"
+      ]
+    },
+    {
+      "id": "research_grantee",
+      "labels": [
+        "Получатель гранта на исследование",
+        "Research grant recipient",
+        "Одержувач гранту на дослідження"
+      ],
+      "refs": [
+        "N"
+      ]
+    },
+    {
+      "id": "accelerator_entrepreneur",
+      "labels": [
+        "Предприниматель, отобранный в акселератор",
+        "Entrepreneur admitted to an accelerator",
+        "Підприємець, відібраний до акселератора"
+      ],
+      "refs": [
+        "N"
+      ]
+    },
+    {
+      "id": "investment_raiser",
+      "labels": [
+        "Основатель, привлёкший инвестиции",
+        "Founder who secured investment",
+        "Засновник, який залучив інвестиції"
+      ],
+      "refs": [
+        "N"
+      ]
+    },
+    {
+      "id": "job_creator",
+      "labels": [
+        "Предприниматель, создавший рабочие места",
+        "Entrepreneur who created jobs",
+        "Підприємець, який створив робочі місця"
+      ],
+      "refs": [
+        "N"
+      ]
+    },
+    {
+      "id": "arts_award_nominee",
+      "labels": [
+        "Номинант на премию в сфере искусства",
+        "Arts award nominee",
+        "Номінант на мистецьку премію"
+      ],
+      "refs": [
+        "O"
+      ]
+    },
+    {
+      "id": "stage_director",
+      "labels": [
+        "Режиссёр спектакля",
+        "Director of a stage production",
+        "Режисер вистави"
+      ],
+      "refs": [
+        "O"
+      ]
+    }
+  ],
+  "source": [
+    {
+      "id": "organizer",
+      "refs": [
+        "A1",
+        "A4",
+        "A7",
+        "O"
+      ],
+      "labels": [
+        "Организатор",
+        "Organizer",
+        "Організатор"
+      ]
+    },
+    {
+      "id": "partner",
+      "refs": [
+        "A5",
+        "N"
+      ],
+      "labels": [
+        "Партнёр",
+        "Partner",
+        "Партнер"
+      ]
+    },
+    {
+      "id": "publisher",
+      "refs": [
+        "A3",
+        "A4",
+        "A6",
+        "O"
+      ],
+      "labels": [
+        "Издатель",
+        "Publisher",
+        "Видавець"
+      ]
+    },
+    {
+      "id": "employer",
+      "refs": [
+        "A8",
+        "A9",
+        "N",
+        "O"
+      ],
+      "labels": [
+        "Работодатель",
+        "Employer",
+        "Роботодавець"
+      ]
+    },
+    {
+      "id": "archive",
+      "refs": [],
+      "labels": [
+        "Архив",
+        "Archive",
+        "Архів"
+      ]
+    },
+    {
+      "id": "client",
+      "refs": [
+        "N",
+        "O"
+      ],
+      "labels": [
+        "Заказчик",
+        "Client",
+        "Замовник"
+      ]
+    },
+    {
+      "id": "laboratory",
+      "refs": [
+        "A5",
+        "N"
+      ],
+      "labels": [
+        "Лаборатория",
+        "Laboratory",
+        "Лабораторія"
+      ]
+    },
+    {
+      "id": "award_jury",
+      "labels": [
+        "Жюри премии",
+        "Award jury",
+        "Журі премії"
+      ],
+      "refs": [
+        "A1",
+        "O"
+      ]
+    },
+    {
+      "id": "sports_league",
+      "labels": [
+        "Спортивная лига",
+        "Sports league",
+        "Спортивна ліга"
+      ],
+      "refs": [
+        "A1"
+      ]
+    },
+    {
+      "id": "professional_association",
+      "labels": [
+        "Профессиональная ассоциация",
+        "Professional association",
+        "Професійна асоціація"
+      ],
+      "refs": [
+        "A1",
+        "A2",
+        "O"
+      ]
+    },
+    {
+      "id": "membership_committee",
+      "labels": [
+        "Комиссия по приёму в ассоциацию",
+        "Association membership committee",
+        "Комісія з прийому до асоціації"
+      ],
+      "refs": [
+        "A2",
+        "O"
+      ]
+    },
+    {
+      "id": "broadcaster",
+      "labels": [
+        "Телеканал или радиостанция",
+        "TV or radio station",
+        "Телеканал або радіостанція"
+      ],
+      "refs": [
+        "A3",
+        "O"
+      ]
+    },
+    {
+      "id": "audience_measurement_service",
+      "labels": [
+        "Служба измерения аудитории СМИ",
+        "Media audience measurement service",
+        "Служба вимірювання аудиторії медіа"
+      ],
+      "refs": [
+        "A3",
+        "A6",
+        "O"
+      ]
+    },
+    {
+      "id": "journal_review_system",
+      "labels": [
+        "Система рецензирования журнала",
+        "Journal peer review system",
+        "Система рецензування журналу"
+      ],
+      "refs": [
+        "A4",
+        "O"
+      ]
+    },
+    {
+      "id": "conference_program_committee",
+      "labels": [
+        "Программный комитет конференции",
+        "Conference program committee",
+        "Програмний комітет конференції"
+      ],
+      "refs": [
+        "A4",
+        "O"
+      ]
+    },
+    {
+      "id": "dissertation_committee",
+      "labels": [
+        "Диссертационный совет",
+        "Doctoral dissertation committee",
+        "Спеціалізована вчена рада"
+      ],
+      "refs": [
+        "A4",
+        "O"
+      ]
+    },
+    {
+      "id": "grant_review_panel",
+      "labels": [
+        "Комиссия по оценке заявок на грант",
+        "Grant review panel",
+        "Комісія з оцінювання заявок на грант"
+      ],
+      "refs": [
+        "A4",
+        "O"
+      ]
+    },
+    {
+      "id": "patent_office",
+      "labels": [
+        "Патентное ведомство",
+        "Patent office",
+        "Патентне відомство"
+      ],
+      "refs": [
+        "A5",
+        "N",
+        "O"
+      ]
+    },
+    {
+      "id": "technology_licensee",
+      "labels": [
+        "Компания с лицензией на технологию",
+        "Technology licensee",
+        "Компанія з ліцензією на технологію"
+      ],
+      "refs": [
+        "A5",
+        "N",
+        "O"
+      ]
+    },
+    {
+      "id": "research_index",
+      "labels": [
+        "База научных публикаций и цитирований",
+        "Research publication and citation database",
+        "База наукових публікацій і цитувань"
+      ],
+      "refs": [
+        "A5",
+        "A6",
+        "N",
+        "O"
+      ]
+    },
+    {
+      "id": "field_expert",
+      "labels": [
+        "Эксперт в вашей области",
+        "Expert in your field",
+        "Експерт у вашій галузі"
+      ],
+      "refs": [
+        "A5",
+        "O"
+      ]
+    },
+    {
+      "id": "art_venue",
+      "labels": [
+        "Музей или художественная галерея",
+        "Museum or art gallery",
+        "Музей або художня галерея"
+      ],
+      "refs": [
+        "A7",
+        "O"
+      ]
+    },
+    {
+      "id": "principal_investigator",
+      "labels": [
+        "Руководитель исследования",
+        "Principal investigator",
+        "Керівник дослідження"
+      ],
+      "refs": [
+        "A8",
+        "O"
+      ]
+    },
+    {
+      "id": "university_rankings",
+      "labels": [
+        "Составитель рейтинга университетов",
+        "University ranking provider",
+        "Укладач рейтингу університетів"
+      ],
+      "refs": [
+        "A8",
+        "O"
+      ]
+    },
+    {
+      "id": "tax_authority",
+      "labels": [
+        "Налоговая служба",
+        "Tax authority",
+        "Податкова служба"
+      ],
+      "refs": [
+        "A9"
+      ]
+    },
+    {
+      "id": "labor_statistics_agency",
+      "labels": [
+        "Служба статистики труда",
+        "Labor statistics agency",
+        "Служба статистики праці"
+      ],
+      "refs": [
+        "A9",
+        "O"
+      ]
+    },
+    {
+      "id": "box_office",
+      "labels": [
+        "Билетная касса или сервис продажи билетов",
+        "Box office or ticketing service",
+        "Квиткова каса або сервіс продажу квитків"
+      ],
+      "refs": [
+        "A10"
+      ]
+    },
+    {
+      "id": "recording_distributor",
+      "labels": [
+        "Дистрибьютор аудио- или видеозаписей",
+        "Music or video distributor",
+        "Дистриб’ютор аудіо- чи відеозаписів"
+      ],
+      "refs": [
+        "A10"
+      ]
+    },
+    {
+      "id": "university_registrar",
+      "labels": [
+        "Учебный отдел университета",
+        "University registrar’s office",
+        "Навчальний відділ університету"
+      ],
+      "refs": [
+        "N"
+      ]
+    },
+    {
+      "id": "professional_licensing_board",
+      "labels": [
+        "Орган, выдавший профессиональную лицензию",
+        "Professional licensing authority",
+        "Орган, що видав професійну ліцензію"
+      ],
+      "refs": [
+        "N"
+      ]
+    },
+    {
+      "id": "grant_provider",
+      "labels": [
+        "Организация, выдавшая грант",
+        "Grant provider",
+        "Організація, що надала грант"
+      ],
+      "refs": [
+        "A8",
+        "N",
+        "O"
+      ]
+    },
+    {
+      "id": "venture_capital_fund",
+      "labels": [
+        "Венчурный фонд",
+        "Venture capital fund",
+        "Венчурний фонд"
+      ],
+      "refs": [
+        "A8",
+        "N",
+        "O"
+      ]
+    },
+    {
+      "id": "angel_investor",
+      "labels": [
+        "Частный инвестор (бизнес-ангел)",
+        "Angel investor",
+        "Приватний інвестор (бізнес-ангел)"
+      ],
+      "refs": [
+        "A8",
+        "N",
+        "O"
+      ]
+    },
+    {
+      "id": "incubator_or_accelerator",
+      "labels": [
+        "Бизнес-инкубатор или акселератор",
+        "Business incubator or accelerator",
+        "Бізнес-інкубатор або акселератор"
+      ],
+      "refs": [
+        "N"
+      ]
+    },
+    {
+      "id": "us_government_agency",
+      "labels": [
+        "Государственное ведомство США",
+        "U.S. government agency",
+        "Державне відомство США"
+      ],
+      "refs": [
+        "N",
+        "O"
+      ]
+    },
+    {
+      "id": "production_studio",
+      "labels": [
+        "Кино- или телестудия",
+        "Film or TV studio",
+        "Кіно- або телестудія"
+      ],
+      "refs": [
+        "O"
+      ]
+    },
+    {
+      "id": "arts_critic",
+      "labels": [
+        "Критик в вашей сфере искусства",
+        "Critic in your field of art",
+        "Критик у вашій галузі мистецтва"
+      ],
+      "refs": [
+        "O"
+      ]
+    }
+  ],
+  "confirmation": [
+    {
+      "id": "letter",
+      "refs": [
+        "A4",
+        "A5",
+        "A8",
+        "N",
+        "O"
+      ],
+      "labels": [
+        "Письмо",
+        "Letter",
+        "Лист"
+      ]
+    },
+    {
+      "id": "report",
+      "refs": [
+        "A5",
+        "N"
+      ],
+      "labels": [
+        "Отчёт",
+        "Report",
+        "Звіт"
+      ]
+    },
+    {
+      "id": "program",
+      "refs": [
+        "A7",
+        "O"
+      ],
+      "labels": [
+        "Программа",
+        "Program",
+        "Програма"
+      ]
+    },
+    {
+      "id": "publication",
+      "refs": [
+        "A3",
+        "A6",
+        "O"
+      ],
+      "labels": [
+        "Публикация",
+        "Publication",
+        "Публікація"
+      ]
+    },
+    {
+      "id": "certificate",
+      "refs": [
+        "A1",
+        "A4",
+        "O"
+      ],
+      "labels": [
+        "Сертификат",
+        "Certificate",
+        "Сертифікат"
+      ]
+    },
+    {
+      "id": "award_list",
+      "refs": [
+        "A1",
+        "O"
+      ],
+      "labels": [
+        "Список лауреатов",
+        "List of award recipients",
+        "Список лауреатів"
+      ]
+    },
+    {
+      "id": "catalogue",
+      "refs": [
+        "A7",
+        "O"
+      ],
+      "labels": [
+        "Каталог проекта",
+        "Project catalogue",
+        "Каталог проєкту"
+      ]
+    },
+    {
+      "id": "forecast",
+      "refs": [
+        "N"
+      ],
+      "labels": [
+        "Прогноз",
+        "Forecast",
+        "Прогноз"
+      ]
+    },
+    {
+      "id": "contract",
+      "refs": [
+        "A9",
+        "N",
+        "O"
+      ],
+      "labels": [
+        "Договор",
+        "Contract",
+        "Договір"
+      ]
+    },
+    {
+      "id": "scope_of_work",
+      "refs": [
+        "N",
+        "O"
+      ],
+      "labels": [
+        "Техническое задание",
+        "Scope of work",
+        "Технічне завдання"
+      ]
+    },
+    {
+      "id": "award_rules",
+      "labels": [
+        "Положение о премии",
+        "Award rules",
+        "Положення про премію"
+      ],
+      "refs": [
+        "A1",
+        "O"
+      ]
+    },
+    {
+      "id": "award_ceremony_video",
+      "labels": [
+        "Видеозапись вручения награды",
+        "Award ceremony video",
+        "Відеозапис вручення нагороди"
+      ],
+      "refs": [
+        "A1",
+        "O"
+      ]
+    },
+    {
+      "id": "award_statistics",
+      "labels": [
+        "Число заявок и наград по категориям",
+        "Entries and awards by category",
+        "Кількість заявок і нагород за категоріями"
+      ],
+      "refs": [
+        "A1",
+        "O"
+      ]
+    },
+    {
+      "id": "association_bylaws",
+      "labels": [
+        "Устав ассоциации с условиями приёма",
+        "Association bylaws with admission criteria",
+        "Статут асоціації з умовами вступу"
+      ],
+      "refs": [
+        "A2",
+        "O"
+      ]
+    },
+    {
+      "id": "membership_record",
+      "labels": [
+        "Выписка из реестра с категорией членства",
+        "Register entry showing membership level",
+        "Витяг із реєстру з категорією членства"
+      ],
+      "refs": [
+        "A2",
+        "O"
+      ]
+    },
+    {
+      "id": "election_minutes",
+      "labels": [
+        "Протокол избрания в члены ассоциации",
+        "Membership election minutes",
+        "Протокол обрання до складу асоціації"
+      ],
+      "refs": [
+        "A2",
+        "O"
+      ]
+    },
+    {
+      "id": "selection_panel_profiles",
+      "labels": [
+        "Биографии экспертов отборочной комиссии",
+        "Selection panel biographies",
+        "Біографії експертів відбіркової комісії"
+      ],
+      "refs": [
+        "A2",
+        "O"
+      ]
+    },
+    {
+      "id": "broadcast_transcript",
+      "labels": [
+        "Расшифровка теле- или радиосюжета",
+        "TV or radio segment transcript",
+        "Стенограма теле- чи радіосюжету"
+      ],
+      "refs": [
+        "A3",
+        "O"
+      ]
+    },
+    {
+      "id": "audience_profile",
+      "labels": [
+        "Данные издания о целевой аудитории",
+        "Publisher’s audience profile",
+        "Дані видання про цільову аудиторію"
+      ],
+      "refs": [
+        "A3",
+        "O"
+      ]
+    },
+    {
+      "id": "circulation_data",
+      "labels": [
+        "Данные о тираже издания",
+        "Circulation figures",
+        "Дані про наклад видання"
+      ],
+      "refs": [
+        "A3",
+        "O"
+      ]
+    },
+    {
+      "id": "media_translation",
+      "labels": [
+        "Перевод публикации СМИ на английский",
+        "English translation of media coverage",
+        "Переклад публікації ЗМІ англійською"
+      ],
+      "refs": [
+        "A3"
+      ]
+    },
+    {
+      "id": "review_completion_log",
+      "labels": [
+        "Журнал выполненных рецензий",
+        "Completed peer review log",
+        "Журнал виконаних рецензій"
+      ],
+      "refs": [
+        "A4",
+        "O"
+      ]
+    },
+    {
+      "id": "conference_review_record",
+      "labels": [
+        "Подтверждение оценки тезисов конференции",
+        "Record of conference abstracts reviewed",
+        "Підтвердження оцінювання тез конференції"
+      ],
+      "refs": [
+        "A4",
+        "O"
+      ]
+    },
+    {
+      "id": "dissertation_minutes",
+      "labels": [
+        "Протокол защиты диссертации",
+        "Dissertation defense committee minutes",
+        "Протокол захисту дисертації"
+      ],
+      "refs": [
+        "A4"
+      ]
+    },
+    {
+      "id": "grant_review_record",
+      "labels": [
+        "Подтверждение экспертизы грантовых заявок",
+        "Record of grant proposals reviewed",
+        "Підтвердження експертизи грантових заявок"
+      ],
+      "refs": [
+        "A4",
+        "O"
+      ]
+    },
+    {
+      "id": "issued_patent",
+      "labels": [
+        "Выданный патент",
+        "Granted patent",
+        "Виданий патент"
+      ],
+      "refs": [
+        "A5",
+        "N",
+        "O"
+      ]
+    },
+    {
+      "id": "citation_comparison",
+      "labels": [
+        "Сравнение цитируемости работ в одной области",
+        "Citation comparison within the field",
+        "Порівняння цитованості праць в одній галузі"
+      ],
+      "refs": [
+        "A5",
+        "N",
+        "O"
+      ]
+    },
+    {
+      "id": "technology_adoption",
+      "labels": [
+        "Акт о внедрении технологии",
+        "Record of technology adoption",
+        "Акт про впровадження технології"
+      ],
+      "refs": [
+        "A5",
+        "N",
+        "O"
+      ]
+    },
+    {
+      "id": "commercial_use_data",
+      "labels": [
+        "Данные о коммерческом применении разработки",
+        "Records of commercial use of an innovation",
+        "Дані про комерційне застосування розробки"
+      ],
+      "refs": [
+        "A5",
+        "N",
+        "O"
+      ]
+    },
+    {
+      "id": "repository_history",
+      "labels": [
+        "История изменений кода с именами авторов",
+        "Code change history with author names",
+        "Історія змін коду з іменами авторів"
+      ],
+      "refs": [
+        "O"
+      ]
+    },
+    {
+      "id": "proceedings_entry",
+      "labels": [
+        "Запись о статье в трудах конференции",
+        "Paper entry in conference proceedings",
+        "Запис про статтю у збірнику праць конференції"
+      ],
+      "refs": [
+        "A6",
+        "O"
+      ]
+    },
+    {
+      "id": "journal_review_policy",
+      "labels": [
+        "Правила рецензирования в журнале",
+        "Journal peer review policy",
+        "Правила рецензування в журналі"
+      ],
+      "refs": [
+        "A6",
+        "O"
+      ]
+    },
+    {
+      "id": "article_byline",
+      "labels": [
+        "Первая страница статьи с именами авторов",
+        "First page of a scholarly article with byline",
+        "Перша сторінка статті з іменами авторів"
+      ],
+      "refs": [
+        "A6",
+        "O"
+      ]
+    },
+    {
+      "id": "gallery_photo",
+      "labels": [
+        "Фото работы в экспозиции с именем автора",
+        "Photo of exhibited work with artist credit",
+        "Фото роботи в експозиції з іменем автора"
+      ],
+      "refs": [
+        "A7"
+      ]
+    },
+    {
+      "id": "online_exhibition_page",
+      "labels": [
+        "Страница виртуальной выставки с работой",
+        "Virtual exhibition page featuring the work",
+        "Сторінка віртуальної виставки з роботою"
+      ],
+      "refs": [
+        "A7"
+      ]
+    },
+    {
+      "id": "organization_chart",
+      "labels": [
+        "Схема подчинения в организации",
+        "Organizational chart",
+        "Схема підпорядкування в організації"
+      ],
+      "refs": [
+        "A8",
+        "O"
+      ]
+    },
+    {
+      "id": "grant_award_notice",
+      "labels": [
+        "Решение о гранте с именем исследователя",
+        "Grant award notice naming the researcher",
+        "Рішення про надання гранту з іменем дослідника"
+      ],
+      "refs": [
+        "A8",
+        "N",
+        "O"
+      ]
+    },
+    {
+      "id": "department_ranking",
+      "labels": [
+        "Национальный рейтинг факультетов",
+        "National ranking of university departments",
+        "Національний рейтинг факультетів"
+      ],
+      "refs": [
+        "A8",
+        "O"
+      ]
+    },
+    {
+      "id": "founding_records",
+      "labels": [
+        "Учредительные документы компании",
+        "Company formation records",
+        "Установчі документи компанії"
+      ],
+      "refs": [
+        "A8",
+        "N"
+      ]
+    },
+    {
+      "id": "pay_stub",
+      "labels": [
+        "Расчётный листок",
+        "Pay stub",
+        "Розрахунковий листок"
+      ],
+      "refs": [
+        "A9",
+        "O"
+      ]
+    },
+    {
+      "id": "tax_return",
+      "labels": [
+        "Налоговая декларация",
+        "Tax return",
+        "Податкова декларація"
+      ],
+      "refs": [
+        "A9",
+        "O"
+      ]
+    },
+    {
+      "id": "wage_survey",
+      "labels": [
+        "Статистика зарплат по должности и региону",
+        "Wage data by position and region",
+        "Статистика зарплат за посадою та регіоном"
+      ],
+      "refs": [
+        "A9",
+        "O"
+      ]
+    },
+    {
+      "id": "timesheet",
+      "labels": [
+        "Табель рабочего времени",
+        "Timesheet",
+        "Табель обліку робочого часу"
+      ],
+      "refs": [
+        "A9",
+        "O"
+      ]
+    },
+    {
+      "id": "box_office_receipts",
+      "labels": [
+        "Данные о кассовых сборах",
+        "Box office receipts",
+        "Дані про касові збори"
+      ],
+      "refs": [
+        "A10",
+        "O"
+      ]
+    },
+    {
+      "id": "recording_sales",
+      "labels": [
+        "Данные о продажах аудио- и видеозаписей",
+        "Audio and video sales figures",
+        "Дані про продажі аудіо- та відеозаписів"
+      ],
+      "refs": [
+        "A10"
+      ]
+    },
+    {
+      "id": "box_office_comparison",
+      "labels": [
+        "Кассовые сборы похожих постановок",
+        "Box office figures for similar productions",
+        "Касові збори подібних постановок"
+      ],
+      "refs": [
+        "A10",
+        "O"
+      ]
+    },
+    {
+      "id": "degree_diploma",
+      "labels": [
+        "Диплом о высшем образовании",
+        "University diploma",
+        "Диплом про вищу освіту"
+      ],
+      "refs": [
+        "N"
+      ]
+    },
+    {
+      "id": "professional_license",
+      "labels": [
+        "Лицензия на профессиональную деятельность",
+        "Professional license",
+        "Ліцензія на професійну діяльність"
+      ],
+      "refs": [
+        "N"
+      ]
+    },
+    {
+      "id": "endeavor_plan",
+      "labels": [
+        "План реализации проекта в США",
+        "Plan for the proposed U.S. endeavor",
+        "План реалізації проєкту в США"
+      ],
+      "refs": [
+        "N"
+      ]
+    },
+    {
+      "id": "funding_plan",
+      "labels": [
+        "План финансирования проекта",
+        "Project funding plan",
+        "План фінансування проєкту"
+      ],
+      "refs": [
+        "N"
+      ]
+    },
+    {
+      "id": "investor_transfer",
+      "labels": [
+        "Подтверждение поступления инвестиций",
+        "Record of investment funds received",
+        "Підтвердження надходження інвестицій"
+      ],
+      "refs": [
+        "N"
+      ]
+    },
+    {
+      "id": "customer_correspondence",
+      "labels": [
+        "Переписка с потенциальными заказчиками",
+        "Correspondence with prospective customers",
+        "Листування з потенційними замовниками"
+      ],
+      "refs": [
+        "N"
+      ]
+    },
+    {
+      "id": "facility_access",
+      "labels": [
+        "Решение о бесплатном доступе к лаборатории",
+        "Approval for free use of lab facilities",
+        "Рішення про безоплатний доступ до лабораторії"
+      ],
+      "refs": [
+        "N"
+      ]
+    },
+    {
+      "id": "trademark_record",
+      "labels": [
+        "Запись в реестре товарных знаков",
+        "Trademark registration record",
+        "Запис у реєстрі торговельних марок"
+      ],
+      "refs": [
+        "N"
+      ]
+    },
+    {
+      "id": "accelerator_admission",
+      "labels": [
+        "Подтверждение приёма в акселератор",
+        "Confirmation of accelerator admission",
+        "Підтвердження вступу до акселератора"
+      ],
+      "refs": [
+        "N"
+      ]
+    },
+    {
+      "id": "production_poster",
+      "labels": [
+        "Афиша с именем исполнителя главной роли",
+        "Poster naming the lead performer",
+        "Афіша з іменем виконавця головної ролі"
+      ],
+      "refs": [
+        "O"
+      ]
+    },
+    {
+      "id": "production_release",
+      "labels": [
+        "Пресс-релиз о предстоящей постановке",
+        "Press release for an upcoming production",
+        "Пресреліз про майбутню постановку"
+      ],
+      "refs": [
+        "O"
+      ]
+    },
+    {
+      "id": "television_ratings",
+      "labels": [
+        "Рейтинги телепередачи в отраслевой прессе",
+        "TV ratings published in the trade press",
+        "Рейтинги телепередачі в галузевій пресі"
+      ],
+      "refs": [
+        "O"
+      ]
+    }
+  ]
+}

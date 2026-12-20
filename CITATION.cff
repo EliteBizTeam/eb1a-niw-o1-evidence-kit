@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "When referring to the toolkit, credit Elite Biz Team and link to this repository."
+title: "EB-1A, EB-2 NIW & O-1 Evidence Toolkit"
+type: software
+authors:
+  - name: "Elite Biz Team"
+    website: "https://elitebiz-team.com/"
+repository-code: "https://github.com/EliteBizTeam/eb1a-niw-o1-evidence-kit"
+url: "https://github.com/EliteBizTeam/eb1a-niw-o1-evidence-kit"
+keywords:
+  - EB-1A
+  - EB-2 NIW
+  - O-1
+  - immigration evidence
+  - expert recommendation letters
+  - request for evidence
+  - offline

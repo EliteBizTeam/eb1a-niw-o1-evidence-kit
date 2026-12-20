@@ -1,0 +1,68 @@
+[
+  {
+    "category": "EB-1A",
+    "source": "https://www.uscis.gov/policy-manual/volume-6-part-f-chapter-2",
+    "ru": {
+      "question": "Награду получило бюро. А я?",
+      "record": "Архитектор указан в каталоге авторов проекта. На сайте конкурса победителем названо бюро.",
+      "check": "Запишите авторство и награду отдельно. Сверьте правила конкурса за тот же год и список лауреатов. Есть ли там ваше имя?",
+      "ask": "Поможете сверить мою роль в проекте со списком лауреатов и подготовить вопросы организатору премии?"
+    },
+    "en": {
+      "question": "My firm won. Was I a recipient?",
+      "record": "The project catalog credits an architect. The competition names the firm as the winner.",
+      "check": "Record the project credit and the award separately. Check the rules and list of recipients for that year. Is your name on the list?",
+      "ask": "Can you help me compare my project credit with the list of recipients and prepare questions for the organizer?"
+    },
+    "uk": {
+      "question": "Нагороду отримало бюро. А я?",
+      "record": "Архітектора вказано серед авторів проєкту. На сайті конкурсу переможцем названо бюро.",
+      "check": "Запишіть авторство й нагороду окремо. Звірте правила конкурсу за той самий рік і список лауреатів. Чи є там ваше ім’я?",
+      "ask": "Допоможете зіставити мою роль у проєкті зі списком лауреатів і підготувати запитання організатору премії?"
+    }
+  },
+  {
+    "category": "EB-2 NIW",
+    "source": "https://www.uscis.gov/policy-manual/volume-6-part-f-chapter-5",
+    "ru": {
+      "question": "Что удалось измерить, а что пока прогноз?",
+      "record": "На одной линии доля брака снизилась с 8% до 5%. В презентации тот же эффект ожидают на 40 заводах.",
+      "check": "В одной строке отметьте отчёт об испытании, в другой — расчёт для остальных площадок. Какие допущения ещё нужно проверить?",
+      "ask": "Поможете отделить результаты пилотного проекта от прогноза и собрать источники для каждого вывода?"
+    },
+    "en": {
+      "question": "What did the pilot actually measure?",
+      "record": "One production line cut its defect rate from 8% to 5%. A slide deck projects the same change at 40 factories.",
+      "check": "Use separate rows for the test report and the forecast. Which assumptions about other sites still need to be checked?",
+      "ask": "Can you help me separate the pilot results from the forecast and identify a source for each claim?"
+    },
+    "uk": {
+      "question": "Що вдалося виміряти, а що поки є прогнозом?",
+      "record": "На одній лінії частка браку знизилася з 8% до 5%. У презентації такий самий ефект прогнозують для 40 заводів.",
+      "check": "В одному рядку зазначте звіт про випробування, в іншому — розрахунок для решти підприємств. Які припущення ще варто перевірити?",
+      "ask": "Допоможете відокремити результати пілотного проєкту від прогнозу та знайти джерела для кожного висновку?"
+    }
+  },
+  {
+    "category": "O-1",
+    "source": "https://www.uscis.gov/policy-manual/volume-2-part-m-chapter-4",
+    "ru": {
+      "question": "Что именно я буду делать в США?",
+      "record": "В договоре со студией указана должность технического директора. В приложении две задачи — разработка движка и постановка света.",
+      "check": "Для каждой задачи укажите даты и ожидаемый результат. Отдельно запишите, в каких прошлых проектах вы применяли эти навыки.",
+      "ask": "Поможете сопоставить будущие обязанности по договору с примерами моих прошлых работ?"
+    },
+    "en": {
+      "question": "What work will I do in the U.S.?",
+      "record": "A studio contract says “technical director.” Its appendix lists two tasks, developing a software engine and designing the lighting.",
+      "check": "Record each assignment with dates and an expected result. Identify past projects that used the same skills in separate rows.",
+      "ask": "Can you help me match my proposed duties in the contract to examples of my past work?"
+    },
+    "uk": {
+      "question": "Яку саме роботу я виконуватиму в США?",
+      "record": "У договорі зі студією вказано посаду технічного директора. У додатку два завдання — розробка рушія та постановка світла.",
+      "check": "Для кожного завдання зазначте дати й очікуваний результат. Окремо запишіть, у яких попередніх проєктах ви застосовували ці навички.",
+      "ask": "Допоможете зіставити майбутні обов’язки за договором із прикладами моїх попередніх робіт?"
+    }
+  }
+]
