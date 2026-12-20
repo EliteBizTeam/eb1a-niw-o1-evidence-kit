@@ -1,5 +1,7 @@
 # EB-1A · How can I document the commercial success of a production or recording?
 
+[Русский](eb1a-sales-ru.md) · [Українська](eb1a-sales-uk.md)
+
 Criterion 10 looks at box office receipts or recording sales that show your commercial success relative to others in comparable areas of the performing arts.
 
 ## What to check before sending
@@ -46,4 +48,11 @@ These are sample requests. The relevant records depend on the facts of each case
 
 [Get help organizing your records for EB-1A](https://elitebiz-team.com/en/services/us-visas-and-immigration/immigrant-visas/eb-1a/)
 
-[README](README.md)
+## Related guides and examples
+
+- [EB-1A · How to document high compensation and choose a fair comparison?](eb1a-pay-en.md)
+- [Can an article about my company count as media coverage of me for EB-1A?](eb1a-press-en.md)
+
+[Download ZIP v1.0.0](https://github.com/EliteBizTeam/eb1a-niw-o1-evidence-kit/releases/download/v1.0.0/eb1a-niw-o1-evidence-kit.zip). Extract the archive and open `index.html` in your browser.
+
+[All guides and case studies](README.md#english)

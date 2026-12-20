@@ -1,5 +1,7 @@
 # EB-1A · Как подтвердить внедрение вашей разработки в другой организации?
 
+[English](eb1a-adoption-en.md) · [Українська](eb1a-adoption-uk.md)
+
 USCIS оценивает, что нового вы лично создали и насколько это важно для всей области. Независимый пользователь может объяснить, какую часть разработки он применял и что изменилось на практике.
 
 ## Что сверить до отправки
@@ -48,4 +50,11 @@ Casey Lane
 
 [Нужна помощь с документами по EB-1A](https://elitebiz-team.com/services/us-visas-and-immigration/immigrant-visas/eb-1a/)
 
-[README](README.md)
+## Материалы по теме
+
+- [Как попросить эксперта описать мой вклад в рекомендательном письме для EB-1A?](eb1a-reference-ru.md)
+- [EB-1A · Рецензия для журнала и метод проверки архивных сканов](case-eb1a-ru.md)
+
+[Скачать ZIP v1.0.0](https://github.com/EliteBizTeam/eb1a-niw-o1-evidence-kit/releases/download/v1.0.0/eb1a-niw-o1-evidence-kit.zip). Распакуйте архив и откройте `index.html` в браузере.
+
+[Все инструкции и учебные дела](README.md#русский)

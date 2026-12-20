@@ -1,8 +1,12 @@
 # How to compare dates and job titles on a résumé and an employment letter
 
+[Русский](compare-ru.md) · [Українська](compare-uk.md)
+
 Identify what each date describes. Joining an employer and starting a new role may happen on different days. If both records refer to the same position and period, ask HR to check the original entry.
 
-**Compare** · [index.html](index.html) · EN
+**Compare** · EN
+
+[Download ZIP v1.0.0](https://github.com/EliteBizTeam/eb1a-niw-o1-evidence-kit/releases/download/v1.0.0/eb1a-niw-o1-evidence-kit.zip). Extract the archive and open `index.html` in your browser.
 
 Change the date type in Record B to Employment. The dates now have different meanings. You can still review the job titles.
 
@@ -54,4 +58,10 @@ This is a preparation tool. It uses only what you enter. It cannot verify origin
 
 [USCIS · Evidence](https://www.uscis.gov/policy-manual/volume-1-part-e-chapter-6)
 
-[README](README.md)
+## Related guides and examples
+
+- [EB-1A · How to document a leading or critical role in an organization?](eb1a-role-en.md)
+- [O-1 · How do I check O-1 work terms with a prospective employer?](o1-terms-en.md)
+- [How to organize a USCIS Request for Evidence (RFE) by issue](rfe-en.md)
+
+[All guides and case studies](README.md#english)

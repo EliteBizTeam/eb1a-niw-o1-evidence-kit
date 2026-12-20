@@ -1,5 +1,7 @@
 # O-1 · Как сверить даты и площадки в графике проектов O-1?
 
+[English](o1-events-en.md) · [Українська](o1-events-uk.md)
+
 Для работы в нескольких местах нужен график с датами и местами работы. Запросите у координатора актуальную версию по каждому этапу.
 
 ## Что сверить до отправки
@@ -46,4 +48,11 @@ Avery Example
 
 [Нужна помощь с документами по O-1](https://elitebiz-team.com/services/us-visas-and-immigration/nonimmigrant-visas/o-1/)
 
-[README](README.md)
+## Материалы по теме
+
+- [O-1 · O-1A для инженера по машинному зрению](case-o1-ru.md)
+- [O-1 · Как уточнить у будущего работодателя условия работы для O-1?](o1-terms-ru.md)
+
+[Скачать ZIP v1.0.0](https://github.com/EliteBizTeam/eb1a-niw-o1-evidence-kit/releases/download/v1.0.0/eb1a-niw-o1-evidence-kit.zip). Распакуйте архив и откройте `index.html` в браузере.
+
+[Все инструкции и учебные дела](README.md#русский)

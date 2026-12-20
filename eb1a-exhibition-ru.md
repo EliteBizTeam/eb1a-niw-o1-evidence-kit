@@ -1,5 +1,7 @@
 # EB-1A · Как подтвердить показ моей работы на художественной выставке?
 
+[English](eb1a-exhibition-en.md) · [Українська](eb1a-exhibition-uk.md)
+
 Для критерия 7 важно установить, что на художественной выставке или показе представили именно вашу работу. Выставка может проходить и онлайн.
 
 ## Что сверить до отправки
@@ -46,4 +48,11 @@ Avery Example
 
 [Нужна помощь с документами по EB-1A](https://elitebiz-team.com/services/us-visas-and-immigration/immigrant-visas/eb-1a/)
 
-[README](README.md)
+## Материалы по теме
+
+- [Может ли статья о компании подтвердить публикацию обо мне для EB-1A?](eb1a-press-ru.md)
+- [Как подтвердить командную награду для EB-1A, если диплом выдан бюро?](eb1a-award-ru.md)
+
+[Скачать ZIP v1.0.0](https://github.com/EliteBizTeam/eb1a-niw-o1-evidence-kit/releases/download/v1.0.0/eb1a-niw-o1-evidence-kit.zip). Распакуйте архив и откройте `index.html` в браузере.
+
+[Все инструкции и учебные дела](README.md#русский)

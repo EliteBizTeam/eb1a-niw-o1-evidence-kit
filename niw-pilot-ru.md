@@ -1,5 +1,7 @@
 # EB-2 NIW · Как проверить результат пилотного проекта отдельно от прогноза?
 
+[English](niw-pilot-en.md) · [Українська](niw-pilot-uk.md)
+
 Данные пилота помогают показать, что уже удалось сделать. Попросите тех, кто проводил измерения, проверить цифры и указать, к какой площадке и периоду они относятся.
 
 ## Что сверить до отправки
@@ -46,4 +48,11 @@ Jordan Lee
 
 [Нужна помощь с документами по EB-2 NIW](https://elitebiz-team.com/services/us-visas-and-immigration/immigrant-visas/eb-2-niw/)
 
-[README](README.md)
+## Материалы по теме
+
+- [EB-2 NIW · Почему результат на одной линии не подтверждает прогноз для 40 заводов](case-niw-ru.md)
+- [EB-2 NIW · Как уточнить интерес партнёра к проекту в США?](niw-project-ru.md)
+
+[Скачать ZIP v1.0.0](https://github.com/EliteBizTeam/eb1a-niw-o1-evidence-kit/releases/download/v1.0.0/eb1a-niw-o1-evidence-kit.zip). Распакуйте архив и откройте `index.html` в браузере.
+
+[Все инструкции и учебные дела](README.md#русский)

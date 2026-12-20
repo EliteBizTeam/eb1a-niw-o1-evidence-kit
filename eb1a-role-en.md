@@ -1,5 +1,7 @@
 # EB-1A · How to document a leading or critical role in an organization?
 
+[Русский](eb1a-role-ru.md) · [Українська](eb1a-role-uk.md)
+
 For a leading role, show what you led. For a critical role, explain how an important outcome depended on your work. USCIS separately considers whether the organization or the specific unit has a distinguished reputation.
 
 ## What to check before sending
@@ -48,4 +50,12 @@ These are sample requests. The relevant records depend on the facts of each case
 
 [Get help organizing your records for EB-1A](https://elitebiz-team.com/en/services/us-visas-and-immigration/immigrant-visas/eb-1a/)
 
-[README](README.md)
+## Related guides and examples
+
+- [How do I ask an expert to describe my contribution in an EB-1A recommendation letter?](eb1a-reference-en.md)
+- [EB-1A · How can I verify the selection rules for my membership level?](eb1a-membership-en.md)
+- [EB-1A · How to document high compensation and choose a fair comparison?](eb1a-pay-en.md)
+
+[Download ZIP v1.0.0](https://github.com/EliteBizTeam/eb1a-niw-o1-evidence-kit/releases/download/v1.0.0/eb1a-niw-o1-evidence-kit.zip). Extract the archive and open `index.html` in your browser.
+
+[All guides and case studies](README.md#english)

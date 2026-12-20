@@ -1,5 +1,7 @@
 # EB-1A · How can I document the display of my work at an art exhibition?
 
+[Русский](eb1a-exhibition-ru.md) · [Українська](eb1a-exhibition-uk.md)
+
 Criterion 7 looks at whether your own work was displayed at an artistic exhibition or showcase. An online exhibition can also qualify.
 
 ## What to check before sending
@@ -46,4 +48,11 @@ These are sample requests. The relevant records depend on the facts of each case
 
 [Get help organizing your records for EB-1A](https://elitebiz-team.com/en/services/us-visas-and-immigration/immigrant-visas/eb-1a/)
 
-[README](README.md)
+## Related guides and examples
+
+- [Can an article about my company count as media coverage of me for EB-1A?](eb1a-press-en.md)
+- [How can I document a team award for EB-1A if the certificate names my firm?](eb1a-award-en.md)
+
+[Download ZIP v1.0.0](https://github.com/EliteBizTeam/eb1a-niw-o1-evidence-kit/releases/download/v1.0.0/eb1a-niw-o1-evidence-kit.zip). Extract the archive and open `index.html` in your browser.
+
+[All guides and case studies](README.md#english)

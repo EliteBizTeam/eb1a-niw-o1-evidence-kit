@@ -1,5 +1,7 @@
 # Can an article about my company count as media coverage of me for EB-1A?
 
+[Русский](eb1a-press-ru.md) · [Українська](eb1a-press-uk.md)
+
 It can if it covers your work. For a story focused on a team project, check whether it connects you to the work or other records document your significant role in it.
 
 ## Fictional example
@@ -45,7 +47,7 @@ Signature of sender (paper copy only) ........................................
 
 ## How to download an editable Word plan
 
-- At the root of the GitHub repository, select Code → Download ZIP. Extract the archive and open index.html in your browser.
+- [Download ZIP v1.0.0](https://github.com/EliteBizTeam/eb1a-niw-o1-evidence-kit/releases/download/v1.0.0/eb1a-niw-o1-evidence-kit.zip). Extract the archive and open index.html in your browser.
 - Select EN, then EB-1A guide and the topic “Media coverage”.
 - Keep “Example” selected or choose “My situation” and answer three questions. Adding your role, date and document is optional.
 - To translate Russian or Ukrainian letter fields, set up the languages once in desktop Chrome under “How can I check?” while online. Use the translation button or enter your translation beside the original. Check names, numbers and meaning. Select “Download Word (.docx)”. You can also add details later in Word.
@@ -56,4 +58,9 @@ This working example helps you check your records. It does not determine whether
 
 [Help from Elite Biz Team with EB-1A materials](https://elitebiz-team.com/en/services/us-visas-and-immigration/immigrant-visas/eb-1a/)
 
-[Back to the kit overview](README.md)
+## Related guides and examples
+
+- [EB-1A · How can I document authorship of a scholarly article?](eb1a-authorship-en.md)
+- [EB-1A · How can I document the display of my work at an art exhibition?](eb1a-exhibition-en.md)
+
+[All guides and case studies](README.md#english)

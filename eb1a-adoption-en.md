@@ -1,5 +1,7 @@
 # EB-1A · How to document another organization’s use of your work?
 
+[Русский](eb1a-adoption-ru.md) · [Українська](eb1a-adoption-uk.md)
+
 USCIS considers whether your own contribution was original and of major significance to the field. An independent user can explain which part they used and what changed in practice.
 
 ## What to check before sending
@@ -48,4 +50,11 @@ These are sample requests. The relevant records depend on the facts of each case
 
 [Get help organizing your records for EB-1A](https://elitebiz-team.com/en/services/us-visas-and-immigration/immigrant-visas/eb-1a/)
 
-[README](README.md)
+## Related guides and examples
+
+- [How do I ask an expert to describe my contribution in an EB-1A recommendation letter?](eb1a-reference-en.md)
+- [EB-1A · A journal review and a method for checking archival scans](case-eb1a-en.md)
+
+[Download ZIP v1.0.0](https://github.com/EliteBizTeam/eb1a-niw-o1-evidence-kit/releases/download/v1.0.0/eb1a-niw-o1-evidence-kit.zip). Extract the archive and open `index.html` in your browser.
+
+[All guides and case studies](README.md#english)

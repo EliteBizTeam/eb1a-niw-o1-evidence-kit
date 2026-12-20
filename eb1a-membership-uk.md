@@ -1,5 +1,7 @@
 # EB-1A · Як підтвердити умови відбору до асоціації?
 
+[English](eb1a-membership-en.md) · [Русский](eb1a-membership-ru.md)
+
 Для вашої категорії членства важливо з’ясувати, чи вимагали видатних досягнень у вашій галузі та чи оцінювали їх експерти з національним або міжнародним визнанням.
 
 ## Що звірити перед надсиланням
@@ -46,4 +48,11 @@ Taylor Morgan
 
 [Потрібна допомога з документами для EB-1A](https://elitebiz-team.com/uk/services/us-visas-and-immigration/immigrant-visas/eb-1a/)
 
-[README](README.md)
+## Матеріали за темою
+
+- [EB-1A · Як підтвердити провідну або критично важливу роль в організації?](eb1a-role-uk.md)
+- [Як звірити дати та посади в резюме й довідці роботодавця](compare-uk.md)
+
+[Завантажити ZIP v1.0.0](https://github.com/EliteBizTeam/eb1a-niw-o1-evidence-kit/releases/download/v1.0.0/eb1a-niw-o1-evidence-kit.zip). Розпакуйте архів і відкрийте `index.html` у браузері.
+
+[Усі інструкції та навчальні справи](README.md#українська)

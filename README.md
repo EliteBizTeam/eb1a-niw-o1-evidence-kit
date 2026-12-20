@@ -29,6 +29,7 @@ No account or document upload is required. Optional translation in supported ver
 
 - [EB-1A · Рецензия для журнала и метод проверки архивных сканов](case-eb1a-ru.md)
 - [EB-2 NIW · От одной упаковочной линии до прогноза для 40 заводов](case-niw-ru.md)
+  В учебном примере доля брака на одной линии снизилась с 8% до 5%. За это время завод сменил поставщика плёнки. По журналу нельзя определить, какая часть снижения связана с обучением.
 - [O-1 · O-1A для инженера по машинному зрению](case-o1-ru.md)
 
 ### С чего начать
@@ -45,7 +46,7 @@ No account or document upload is required. Optional translation in supported ver
 
 **Как получить подтверждение для EB-1A?** Допустим, за проект наградили ваше бюро. В каталоге вы указаны как автор. Разбор поможет выяснить, подтверждает ли документ именно ваше награждение, и составить запрос организатору на выбранном языке.
 
-1. На GitHub выберите **Code → Download ZIP**. Распакуйте архив и откройте **index.html** на компьютере. Если нужен перевод, откройте **Как проверить?** вверху страницы в поддерживаемой версии Chrome. Один раз подготовьте нужные языки и дождитесь загрузки пакетов, пока есть интернет. Теперь можно отключиться от сети.
+1. [Скачать ZIP v1.0.0](https://github.com/EliteBizTeam/eb1a-niw-o1-evidence-kit/releases/download/v1.0.0/eb1a-niw-o1-evidence-kit.zip). Распакуйте архив и откройте **index.html** на компьютере. Если нужен перевод, откройте **Как проверить?** вверху страницы в поддерживаемой версии Chrome. Один раз подготовьте нужные языки и дождитесь загрузки пакетов, пока есть интернет. Теперь можно отключиться от сети.
 2. Выберите **RU** и тему. Сравните пример с вашим документом, нажмите **Моя ситуация** и ответьте на три вопроса. Если факта нет в документе, выберите «Пока не знаю».
 3. В разделе **Подставить мои данные в письмо** заполните нужные поля. Можно оставить их пустыми. Если перевод недоступен, впишите перевод рядом с оригиналом. Перед скачиванием сверьте имена, числа и смысл с документами.
 4. Выберите **Скачать Word (.docx)** для всего разбора или **Только письмо в Word** для редактирования письма. В разборе EB-1A после запроса есть проверка ответа и дальнейшие действия. Замените подсказки в скобках через Ctrl+H в Word. Приложение ничего не отправляет.
@@ -102,6 +103,7 @@ Start in Case studies. Read the documents in order, compare the dates and check 
 
 - [EB-1A · A journal review and a method for checking archival scans](case-eb1a-en.md)
 - [EB-2 NIW · From one packaging line to a forecast for 40 plants](case-niw-en.md)
+  In this fictional case, the defect rate on one line fell from 8% to 5%. The plant also changed film suppliers. The log cannot show how much of the drop came from training.
 - [O-1 · O-1A for a machine vision engineer](case-o1-en.md)
 
 ### Where to start
@@ -118,7 +120,7 @@ Set the interface language with **RU / EN / UK**. Choose **Document language** f
 
 **How do I request evidence for EB-1A?** If the winner list names your firm and the project catalog credits you as the designer, start by checking whether the award record names you as a recipient. The toolkit helps you draft a request for the original record.
 
-1. On GitHub, choose **Code → Download ZIP**. Extract the archive and open **index.html** on your computer. For translation, use a supported desktop version of Chrome. Open **How can I check?** at the top of the page and set up your languages once while online. Wait for the language packs to download before disconnecting.
+1. [Download ZIP v1.0.0](https://github.com/EliteBizTeam/eb1a-niw-o1-evidence-kit/releases/download/v1.0.0/eb1a-niw-o1-evidence-kit.zip). Extract the archive and open **index.html** on your computer. For translation, use a supported desktop version of Chrome. Open **How can I check?** at the top of the page and set up your languages once while online. Wait for the language packs to download before disconnecting.
 2. Choose **EN**, a topic and **My situation**. Answer three questions using only what the record says.
 3. Open **Fill in my letter** and add any details you need. All fields are optional. If translation is unavailable, enter the translation beside the original. Check names, numbers and meaning against your records before downloading.
 4. Select **Download Word (.docx)** for the full review or **Letter only in Word** to edit the letter separately. The EB-1A review adds steps for checking the reply and following up. Replace prompts using Ctrl+H in Word. The app does not send anything.
@@ -177,6 +179,7 @@ This preparation tool does not determine eligibility or predict a USCIS decision
 
 - [EB-1A · Рецензія для журналу й метод перевірки архівних сканів](case-eb1a-uk.md)
 - [EB-2 NIW · Від однієї пакувальної лінії до прогнозу для 40 заводів](case-niw-uk.md)
+  У навчальному прикладі частка браку на одній лінії знизилася з 8% до 5%. За цей час завод змінив постачальника плівки. За журналом не можна визначити, яка частина зниження пов’язана з навчанням.
 - [O-1 · O-1A для інженерки з машинного зору](case-o1-uk.md)
 
 ### З чого почати
@@ -193,7 +196,7 @@ This preparation tool does not determine eligibility or predict a USCIS decision
 
 **Як отримати підтвердження для EB-1A?** Якщо нагороду присудили бюро, а в каталозі ви вказані як автор проєкту, з’ясуйте, чи є ви серед лауреатів. Інструмент допоможе скласти запит до організатора обраною мовою.
 
-1. На GitHub виберіть **Code → Download ZIP**. Розпакуйте архів і відкрийте **index.html** на комп’ютері. Якщо потрібен переклад, відкрийте **Як перевірити?** вгорі сторінки в підтримуваній версії Chrome. Один раз підготуйте потрібні мови й дочекайтеся завантаження пакетів, поки є інтернет. Тепер можна від’єднатися від мережі.
+1. [Завантажити ZIP v1.0.0](https://github.com/EliteBizTeam/eb1a-niw-o1-evidence-kit/releases/download/v1.0.0/eb1a-niw-o1-evidence-kit.zip). Розпакуйте архів і відкрийте **index.html** на комп’ютері. Якщо потрібен переклад, відкрийте **Як перевірити?** вгорі сторінки в підтримуваній версії Chrome. Один раз підготуйте потрібні мови й дочекайтеся завантаження пакетів, поки є інтернет. Тепер можна від’єднатися від мережі.
 2. Виберіть **UK**, тему та **Моя ситуація**. Дайте відповіді на три запитання, спираючись на документ.
 3. У розділі **Підставити мої дані в лист** заповніть потрібні поля. Можна залишити їх порожніми. Якщо переклад недоступний, впишіть переклад поруч з оригіналом. Перед завантаженням звірте імена, числа та зміст із документами.
 4. Виберіть **Завантажити Word (.docx)** для всього розбору або **Лише лист у Word** для редагування листа. Після запиту в розборі EB-1A є перевірка відповіді й подальші дії. Замініть підказки в дужках через Ctrl+H у Word. Застосунок нічого не надсилає.

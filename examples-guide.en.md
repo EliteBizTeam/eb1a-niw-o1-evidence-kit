@@ -1,6 +1,8 @@
 # How to organize EB-1A, O-1 and EB-2 NIW records
 
-These examples are fictional. Extract the ZIP, open [index.html](index.html) in a browser and choose EN → My records → My list. Check each claim against the source. Seek legal advice from a U.S. immigration attorney.
+[Русский](examples-guide.ru.md) · [Українська](examples-guide.uk.md)
+
+These examples are fictional. Extract the [ZIP v1.0.0](https://github.com/EliteBizTeam/eb1a-niw-o1-evidence-kit/releases/download/v1.0.0/eb1a-niw-o1-evidence-kit.zip), open `index.html` in a browser and choose EN → My records → My list. Check each claim against the source. Seek legal advice from a U.S. immigration attorney.
 
 ## EB-1A. Who received the team award?
 
@@ -26,5 +28,10 @@ Over one month, the defect rate on one production line fell from 8% to 5%. A pre
 
 What supports the forecast for the other factories? For [EB-2 NIW](https://elitebiz-team.com/en/services/us-visas-and-immigration/immigrant-visas/eb-2-niw/), Elite Biz Team can help you sort the trial results and list the assumptions behind the projections.
 
+## Related guides and examples
 
-[README](README.md)
+- [How can I document a team award for EB-1A if the certificate names my firm?](eb1a-award-en.md)
+- [O-1 · How do I check O-1 work terms with a prospective employer?](o1-terms-en.md)
+- [EB-2 NIW · How can I verify pilot results separately from a forecast?](niw-pilot-en.md)
+
+[All guides and case studies](README.md#english)

@@ -1,5 +1,7 @@
 # EB-2 NIW · From one packaging line to a forecast for 40 plants
 
+[Русский](case-niw-ru.md) · [Українська](case-niw-uk.md)
+
 **Sample only. Do not send this document as written. Enter your own details, check the facts and remove all prompts.**
 
 An engineer proposes a way to compare packaging defects across U.S. plants. Check her plan against two letters to distinguish measured results, expressions of interest and projections.
@@ -150,4 +152,12 @@ Copy the letter you need to a new file. Use Ctrl+H in Word for names and organiz
 
 2. [Matter of Dhanasar, 26 I&N Dec. 884, 889–894 (AAO 2016)](https://www.justice.gov/eoir/page/file/920996/dl)
 
-[README](README.md)
+## Related guides and examples
+
+- [EB-2 NIW · How can I verify pilot results separately from a forecast?](niw-pilot-en.md)
+- [EB-2 NIW · How can I check a partner’s interest in a U.S. project?](niw-project-en.md)
+- [How to organize EB-1A, O-1 and EB-2 NIW records](examples-guide.en.md)
+
+[Download ZIP v1.0.0](https://github.com/EliteBizTeam/eb1a-niw-o1-evidence-kit/releases/download/v1.0.0/eb1a-niw-o1-evidence-kit.zip). Extract the archive and open `index.html` in your browser.
+
+[All guides and case studies](README.md#english)

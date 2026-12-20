@@ -1,5 +1,7 @@
 # O-1 · O-1A for a machine vision engineer
 
+[Русский](case-o1-ru.md) · [Українська](case-o1-uk.md)
+
 **Sample only. Do not send this document as written. Enter your own details, check the facts and remove all prompts.**
 
 How to document an engineer’s contribution to glass inspection and connect it to work in two cities. A brief guide to the rules precedes a fictional case, three letters and an itinerary. All names, organizations, figures and records are invented for training.
@@ -160,4 +162,12 @@ Copy the letter you need to a new file. Use Ctrl+H in Word for names and organiz
 
 4. [8 CFR 214.2(o) — Aliens of extraordinary ability or achievement](https://www.ecfr.gov/current/title-8/section-214.2#p-214.2%28o%29)
 
-[README](README.md)
+## Related guides and examples
+
+- [O-1 · How do I verify dates and venues for my O-1 itinerary?](o1-events-en.md)
+- [O-1 · How do I check O-1 work terms with a prospective employer?](o1-terms-en.md)
+- [How to draft an expert recommendation letter for EB-1A, O-1 or EB-2 NIW](recommend-en.md)
+
+[Download ZIP v1.0.0](https://github.com/EliteBizTeam/eb1a-niw-o1-evidence-kit/releases/download/v1.0.0/eb1a-niw-o1-evidence-kit.zip). Extract the archive and open `index.html` in your browser.
+
+[All guides and case studies](README.md#english)

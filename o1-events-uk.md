@@ -1,5 +1,7 @@
 # O-1 · Як звірити дати й майданчики в графіку проєктів O-1?
 
+[English](o1-events-en.md) · [Русский](o1-events-ru.md)
+
 Для роботи в кількох місцях потрібен графік із датами й місцями роботи. Запитайте в координатора актуальний розклад кожного етапу.
 
 ## Що звірити перед надсиланням
@@ -46,4 +48,11 @@ Avery Example
 
 [Потрібна допомога з документами для O-1](https://elitebiz-team.com/uk/services/us-visas-and-immigration/nonimmigrant-visas/o-1/)
 
-[README](README.md)
+## Матеріали за темою
+
+- [O-1 · O-1A для інженерки з машинного зору](case-o1-uk.md)
+- [O-1 · Як уточнити в майбутнього роботодавця умови роботи для O-1?](o1-terms-uk.md)
+
+[Завантажити ZIP v1.0.0](https://github.com/EliteBizTeam/eb1a-niw-o1-evidence-kit/releases/download/v1.0.0/eb1a-niw-o1-evidence-kit.zip). Розпакуйте архів і відкрийте `index.html` у браузері.
+
+[Усі інструкції та навчальні справи](README.md#українська)

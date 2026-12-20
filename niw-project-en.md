@@ -1,5 +1,7 @@
 # EB-2 NIW · How can I check a partner’s interest in a U.S. project?
 
+[Русский](niw-project-ru.md) · [Українська](niw-project-uk.md)
+
 Describe what you propose to do, where and for whom. A partner’s reply can clarify which part of the project they would consider and on what terms.
 
 ## What to check before sending
@@ -46,4 +48,11 @@ These are sample requests. The relevant records depend on the facts of each case
 
 [Get help organizing your records for EB-2 NIW](https://elitebiz-team.com/en/services/us-visas-and-immigration/immigrant-visas/eb-2-niw/)
 
-[README](README.md)
+## Related guides and examples
+
+- [EB-2 NIW · Why the results on one line do not establish the forecast for 40 plants](case-niw-en.md)
+- [EB-2 NIW · How can I verify pilot results separately from a forecast?](niw-pilot-en.md)
+
+[Download ZIP v1.0.0](https://github.com/EliteBizTeam/eb1a-niw-o1-evidence-kit/releases/download/v1.0.0/eb1a-niw-o1-evidence-kit.zip). Extract the archive and open `index.html` in your browser.
+
+[All guides and case studies](README.md#english)

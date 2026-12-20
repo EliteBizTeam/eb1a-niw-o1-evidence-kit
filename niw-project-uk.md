@@ -1,5 +1,7 @@
 # EB-2 NIW · Як уточнити зацікавленість партнера у проєкті в США?
 
+[English](niw-project-en.md) · [Русский](niw-project-ru.md)
+
 Опишіть, що ви пропонуєте зробити, де й для кого. Відповідь партнера допоможе з’ясувати, яку частину проєкту він готовий обговорити й на яких умовах.
 
 ## Що звірити перед надсиланням
@@ -46,4 +48,11 @@ Alex Morgan
 
 [Потрібна допомога з документами для EB-2 NIW](https://elitebiz-team.com/uk/services/us-visas-and-immigration/immigrant-visas/eb-2-niw/)
 
-[README](README.md)
+## Матеріали за темою
+
+- [EB-2 NIW · Чому результат на одній лінії не підтверджує прогноз для 40 заводів](case-niw-uk.md)
+- [EB-2 NIW · Як перевірити результат пілотного проєкту окремо від прогнозу?](niw-pilot-uk.md)
+
+[Завантажити ZIP v1.0.0](https://github.com/EliteBizTeam/eb1a-niw-o1-evidence-kit/releases/download/v1.0.0/eb1a-niw-o1-evidence-kit.zip). Розпакуйте архів і відкрийте `index.html` у браузері.
+
+[Усі інструкції та навчальні справи](README.md#українська)

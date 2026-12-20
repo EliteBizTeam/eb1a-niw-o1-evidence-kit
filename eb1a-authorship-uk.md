@@ -1,5 +1,7 @@
 # EB-1A · Як підтвердити авторство наукової статті?
 
+[English](eb1a-authorship-en.md) · [Русский](eb1a-authorship-ru.md)
+
 Уточніть, як видавець зазначив ваше ім’я, до якого типу відніс статтю та для яких читачів випускає журнал. Це допоможе перевірити авторство, науковий характер праці й профіль видання.
 
 ## Що звірити перед надсиланням
@@ -46,4 +48,11 @@ Casey James Ellis
 
 [Потрібна допомога з документами для EB-1A](https://elitebiz-team.com/uk/services/us-visas-and-immigration/immigrant-visas/eb-1a/)
 
-[README](README.md)
+## Матеріали за темою
+
+- [Чи може стаття про компанію підтвердити публікацію про мене для EB-1A?](eb1a-press-uk.md)
+- [Чи достатньо запрошення рецензувати статтю для критерію суддівства EB-1A?](eb1a-judging-uk.md)
+
+[Завантажити ZIP v1.0.0](https://github.com/EliteBizTeam/eb1a-niw-o1-evidence-kit/releases/download/v1.0.0/eb1a-niw-o1-evidence-kit.zip). Розпакуйте архів і відкрийте `index.html` у браузері.
+
+[Усі інструкції та навчальні справи](README.md#українська)

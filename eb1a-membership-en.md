@@ -1,5 +1,7 @@
 # EB-1A · How can I verify the selection rules for my membership level?
 
+[Русский](eb1a-membership-ru.md) · [Українська](eb1a-membership-uk.md)
+
 For your membership level, check whether admission required outstanding achievements in your field and whether nationally or internationally recognized experts assessed them.
 
 ## What to check before sending
@@ -46,4 +48,11 @@ These are sample requests. The relevant records depend on the facts of each case
 
 [Get help organizing your records for EB-1A](https://elitebiz-team.com/en/services/us-visas-and-immigration/immigrant-visas/eb-1a/)
 
-[README](README.md)
+## Related guides and examples
+
+- [EB-1A · How to document a leading or critical role in an organization?](eb1a-role-en.md)
+- [How to compare dates and job titles on a résumé and an employment letter](compare-en.md)
+
+[Download ZIP v1.0.0](https://github.com/EliteBizTeam/eb1a-niw-o1-evidence-kit/releases/download/v1.0.0/eb1a-niw-o1-evidence-kit.zip). Extract the archive and open `index.html` in your browser.
+
+[All guides and case studies](README.md#english)

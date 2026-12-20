@@ -1,5 +1,7 @@
 # Is a peer review invitation enough to show judging for EB-1A?
 
+[Русский](eb1a-judging-ru.md) · [Українська](eb1a-judging-uk.md)
+
 No. Look for evidence that the journal received your review. An editor’s acknowledgment or a completed assignment in your reviewer portal can help document this.
 
 ## Fictional example
@@ -47,7 +49,7 @@ Signature of sender (paper copy only) ........................................
 
 ## How to download an editable Word plan
 
-- At the root of the GitHub repository, select Code → Download ZIP. Extract the archive and open index.html in your browser.
+- [Download ZIP v1.0.0](https://github.com/EliteBizTeam/eb1a-niw-o1-evidence-kit/releases/download/v1.0.0/eb1a-niw-o1-evidence-kit.zip). Extract the archive and open index.html in your browser.
 - Select EN, then EB-1A guide and the topic “Peer review”.
 - Keep “Example” selected or choose “My situation” and answer three questions. Adding your role, date and document is optional.
 - To translate Russian or Ukrainian letter fields, set up the languages once in desktop Chrome under “How can I check?” while online. Use the translation button or enter your translation beside the original. Check names, numbers and meaning. Select “Download Word (.docx)”. You can also add details later in Word.
@@ -58,4 +60,9 @@ This working example helps you check your records. It does not determine whether
 
 [Help from Elite Biz Team with EB-1A materials](https://elitebiz-team.com/en/services/us-visas-and-immigration/immigrant-visas/eb-1a/)
 
-[Back to the kit overview](README.md)
+## Related guides and examples
+
+- [EB-1A · A journal review and a method for checking archival scans](case-eb1a-en.md)
+- [How to organize a USCIS Request for Evidence (RFE) by issue](rfe-en.md)
+
+[All guides and case studies](README.md#english)

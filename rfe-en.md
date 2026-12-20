@@ -1,8 +1,12 @@
 # How to organize a USCIS Request for Evidence (RFE) by issue
 
+[Русский](rfe-ru.md) · [Українська](rfe-uk.md)
+
 Read the notice in full. Check its heading, exact deadline and response instructions. For each item, note what USCIS asks for, which records were submitted, what remains unsupported and how to verify it. Leave out case numbers, names and addresses.
 
-**RFE tracker** · [index.html](index.html) · EN
+**RFE tracker** · EN
+
+[Download ZIP v1.0.0](https://github.com/EliteBizTeam/eb1a-niw-o1-evidence-kit/releases/download/v1.0.0/eb1a-niw-o1-evidence-kit.zip). Extract the archive and open `index.html` in your browser.
 
 Use Add item for additional questions in the same RFE. The issues share a deadline. Your Word file combines them into one internal plan. Do not send it to USCIS as a response. A NOID triggers separate guidance. If the deadline or request is unclear, contact a US immigration attorney promptly.
 
@@ -44,4 +48,9 @@ This is a preparation tool. It uses only what you enter. It cannot verify origin
 
 [USCIS · Evidence](https://www.uscis.gov/policy-manual/volume-1-part-e-chapter-6)
 
-[README](README.md)
+## Related guides and examples
+
+- [Is a peer review invitation enough to show judging for EB-1A?](eb1a-judging-en.md)
+- [How to compare dates and job titles on a résumé and an employment letter](compare-en.md)
+
+[All guides and case studies](README.md#english)

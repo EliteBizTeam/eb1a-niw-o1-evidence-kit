@@ -1,5 +1,7 @@
 # EB-1A · How can I document authorship of a scholarly article?
 
+[Русский](eb1a-authorship-ru.md) · [Українська](eb1a-authorship-uk.md)
+
 Check your published byline, the article type and the journal’s intended readership. These details help document authorship, the scholarly nature of the work and the publication’s audience.
 
 ## What to check before sending
@@ -46,4 +48,11 @@ These are sample requests. The relevant records depend on the facts of each case
 
 [Get help organizing your records for EB-1A](https://elitebiz-team.com/en/services/us-visas-and-immigration/immigrant-visas/eb-1a/)
 
-[README](README.md)
+## Related guides and examples
+
+- [Can an article about my company count as media coverage of me for EB-1A?](eb1a-press-en.md)
+- [Is a peer review invitation enough to show judging for EB-1A?](eb1a-judging-en.md)
+
+[Download ZIP v1.0.0](https://github.com/EliteBizTeam/eb1a-niw-o1-evidence-kit/releases/download/v1.0.0/eb1a-niw-o1-evidence-kit.zip). Extract the archive and open `index.html` in your browser.
+
+[All guides and case studies](README.md#english)

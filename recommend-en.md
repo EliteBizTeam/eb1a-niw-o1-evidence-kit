@@ -1,8 +1,12 @@
 # How to draft an expert recommendation letter for EB-1A, O-1 or EB-2 NIW
 
+[Русский](recommend-ru.md) · [Українська](recommend-uk.md)
+
 Describe one event. What did the person do, how does the writer know and which record supports the result? Identify what the rest of the team did. The author must check the assessment, revise the letter in their own words and decide whether to sign it.
 
-**Expert letter** · [index.html](index.html) · EN
+**Expert letter** · EN
+
+[Download ZIP v1.0.0](https://github.com/EliteBizTeam/eb1a-niw-o1-evidence-kit/releases/download/v1.0.0/eb1a-niw-o1-evidence-kit.zip). Extract the archive and open `index.html` in your browser.
 
 Choose firsthand observation or independent review of records. If you have not established the basis for the letter, choose Not yet clear. You will get a request for the expert to review the work. For Russian or Ukrainian entries, set up language packs in desktop Chrome under “How can I check?” while online. Use the translation button or enter your translation beside the original. Check names, numbers and meaning before downloading. Machine translations are not certified.
 
@@ -65,4 +69,9 @@ This is a preparation tool. It uses only what you enter. It cannot verify origin
 
 [USCIS · EB-1A](https://www.uscis.gov/policy-manual/volume-6-part-f-chapter-2) · [EB-2 NIW](https://www.uscis.gov/policy-manual/volume-6-part-f-chapter-5) · [O-1](https://www.uscis.gov/policy-manual/volume-2-part-m-chapter-4)
 
-[README](README.md)
+## Related guides and examples
+
+- [How do I ask an expert to describe my contribution in an EB-1A recommendation letter?](eb1a-reference-en.md)
+- [O-1 · O-1A for a machine vision engineer](case-o1-en.md)
+
+[All guides and case studies](README.md#english)

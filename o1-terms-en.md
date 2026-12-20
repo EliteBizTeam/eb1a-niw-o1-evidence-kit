@@ -1,5 +1,7 @@
 # O-1 · How do I check O-1 work terms with a prospective employer?
 
+[Русский](o1-terms-ru.md) · [Українська](o1-terms-uk.md)
+
 For a direct hire, check the written contract with the employer. If there is no written contract, you can summarize the terms of an actual oral agreement.
 
 ## What to check before sending
@@ -46,4 +48,11 @@ These are sample requests. The relevant records depend on the facts of each case
 
 [Get help organizing your records for O-1](https://elitebiz-team.com/en/services/us-visas-and-immigration/nonimmigrant-visas/o-1/)
 
-[README](README.md)
+## Related guides and examples
+
+- [O-1 · How do I verify dates and venues for my O-1 itinerary?](o1-events-en.md)
+- [O-1 · O-1A for a machine vision engineer](case-o1-en.md)
+
+[Download ZIP v1.0.0](https://github.com/EliteBizTeam/eb1a-niw-o1-evidence-kit/releases/download/v1.0.0/eb1a-niw-o1-evidence-kit.zip). Extract the archive and open `index.html` in your browser.
+
+[All guides and case studies](README.md#english)

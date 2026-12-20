@@ -1,5 +1,7 @@
 # EB-1A · A journal review and a method for checking archival scans
 
+[Русский](case-eb1a-ru.md) · [Українська](case-eb1a-uk.md)
+
 **Sample only. Do not send this document as written. Enter your own details, check the facts and remove all prompts.**
 
 Ada Velt’s training case uses editorial records and two technical reports to trace her part in a team project and the results at one archive. All participants, names and data are fictional.
@@ -138,4 +140,12 @@ Copy the letter you need to a new file. Use Ctrl+H in Word for names and organiz
 
 2. [8 CFR § 204.5(h) — Aliens with extraordinary ability](https://www.ecfr.gov/current/title-8/section-204.5#p-204.5%28h%29)
 
-[README](README.md)
+## Related guides and examples
+
+- [Is a peer review invitation enough to show judging for EB-1A?](eb1a-judging-en.md)
+- [EB-1A · How to document another organization’s use of your work?](eb1a-adoption-en.md)
+- [How do I ask an expert to describe my contribution in an EB-1A recommendation letter?](eb1a-reference-en.md)
+
+[Download ZIP v1.0.0](https://github.com/EliteBizTeam/eb1a-niw-o1-evidence-kit/releases/download/v1.0.0/eb1a-niw-o1-evidence-kit.zip). Extract the archive and open `index.html` in your browser.
+
+[All guides and case studies](README.md#english)
