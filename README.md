@@ -1,10 +1,12 @@
+<a href="https://elitebiz-team.com/"><img src="elite-biz-team.svg" width="270" alt="Elite Biz Team · Consulting Experts"></a>
+
 # EB-1A, EB-2 NIW & O-1 evidence toolkit · Elite Biz Team
 
 [English](#english) · [Русский](#русский) · [Українська](#українська)
 
 Elite Biz Team’s free toolkit helps you organize evidence for EB-1A, EB-2 NIW and O-1, draft [expert recommendation letters](recommend-en.md) and track requests for evidence (RFEs). Use 18 guides and 3 fictional case studies in English, Russian and Ukrainian. Export editable Word documents locally without uploading your records.
 
-**[Download ZIP](https://github.com/EliteBizTeam/eb1a-niw-o1-evidence-kit/archive/refs/heads/main.zip)** to run the toolkit offline. Extract the archive and open **index.html** in your browser.
+**[Download ZIP](https://github.com/EliteBizTeam/eb1a-niw-o1-evidence-kit/releases/download/v1.0.0/eb1a-niw-o1-evidence-kit.zip)** to run the toolkit offline. Extract the archive and open **index.html** in your browser.
 
 No account or document upload is required. Optional translation in supported versions of Chrome may require a language pack first. Review every translation and draft before use. This independent educational project provides no legal advice or eligibility decisions.
 
@@ -16,6 +18,8 @@ No account or document upload is required. Optional translation in supported ver
 - **USCIS RFE** · [How do I match each item in a Request for Evidence to my records?](rfe-en.md)
 
 ## Русский
+
+**[Скачать ZIP](https://github.com/EliteBizTeam/eb1a-niw-o1-evidence-kit/releases/download/v1.0.0/eb1a-niw-o1-evidence-kit.zip)** · Распакуйте архив и откройте `index.html` в браузере.
 
 Бесплатный инструмент Elite Biz Team помогает подготовить [рекомендательное письмо для EB-1A](recommend-ru.md), [проверить результаты проекта для EB-2 NIW](niw-pilot-ru.md), [сверить график для O-1](o1-events-ru.md) и [разобрать запрос доказательств USCIS](rfe-ru.md). Выберите язык документа отдельно от языка интерфейса и сохраните редактируемый файл Word.
 
@@ -163,6 +167,8 @@ This preparation tool does not determine eligibility or predict a USCIS decision
 
 ## Українська
 
+**[Завантажити ZIP](https://github.com/EliteBizTeam/eb1a-niw-o1-evidence-kit/releases/download/v1.0.0/eb1a-niw-o1-evidence-kit.zip)** · Розпакуйте архів і відкрийте `index.html` у браузері.
+
 Безкоштовний інструмент Elite Biz Team допомагає підготувати [рекомендаційний лист для EB-1A](recommend-uk.md), [перевірити результати проєкту для EB-2 NIW](niw-pilot-uk.md), [звірити графік для O-1](o1-events-uk.md) і [розібрати запит доказів USCIS](rfe-uk.md). Виберіть мову документа окремо від мови інтерфейсу та збережіть файл Word для редагування.
 
 ### Навчальні справи
@@ -242,6 +248,12 @@ Word documents use Times New Roman, 12 pt. Use Print → Save as PDF for a fixed
 
 Optional developer check with Node.js 22 or later — run `node offline.cjs` from the extracted folder. The forms run in a current browser with JavaScript enabled. Optional on-device translation uses the built-in Translator API in supported desktop versions of Chrome.
 
+## Verified download
+
+[Release v1.0.0](https://github.com/EliteBizTeam/eb1a-niw-o1-evidence-kit/releases/tag/v1.0.0) · SHA-256 of `eb1a-niw-o1-evidence-kit.zip`
+
+`0213ca3cb324c987ff64ac3c365b089c8fe198adc464e3ae3a726cf90eeb4562`
+
 ## Rights
 
 The software code is licensed under the [MIT License](LICENSE). Original editorial text, examples, letters, translations and the Elite Biz Team name and logo are excluded from the software license. You may edit and use the generated documents and requests for your own case. No client stories, photographs or official application forms are included.
@@ -273,4 +285,6 @@ category · role · date (YYYY-MM-DD) · source · confirmation
 
 ## Elite Biz Team · Контакты / Contact / Контакти
 
-[+1 (805) 795-8019](tel:+18057958019) · [WhatsApp](https://wa.me/18057958019) · [Telegram](https://t.me/EliteBizTeamUS) · [info@elitebiz-team.com](mailto:info@elitebiz-team.com)
++1 (805) 795-8019 · [WhatsApp](https://wa.me/18057958019) · [Telegram](https://t.me/EliteBizTeamUS) · [info@elitebiz-team.com](mailto:info@elitebiz-team.com)
+
+[Elite Biz Team](https://elitebiz-team.com/) · [Контакты](https://elitebiz-team.com/contact-us/) · [Contact us](https://elitebiz-team.com/en/contact-us/) · [Контакти](https://elitebiz-team.com/uk/contact-us/)
