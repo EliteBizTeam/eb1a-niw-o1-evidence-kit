@@ -60,6 +60,8 @@ This is a preparation tool. It uses only what you enter. It cannot verify origin
 
 ## Related guides and examples
 
+- Checked the dates and job titles? [How can these records help you compare EB-1A and EB-2 NIW?](https://elitebiz-team.com/en/blog/green-card-without-an-employer-2027/)
+
 - [EB-1A · How to document a leading or critical role in an organization?](eb1a-role-en.md)
 - [O-1 · How do I check O-1 work terms with a prospective employer?](o1-terms-en.md)
 - [How to organize a USCIS Request for Evidence (RFE) by issue](rfe-en.md)

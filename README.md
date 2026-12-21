@@ -4,7 +4,11 @@
 
 [English](#english) · [Русский](#русский) · [Українська](#українська)
 
-Elite Biz Team’s free toolkit helps you organize evidence for EB-1A, EB-2 NIW and O-1, draft [expert recommendation letters](recommend-en.md) and track requests for evidence (RFEs). Use 18 guides and 3 fictional case studies in English, Russian and Ukrainian. Export editable Word documents locally without uploading your records.
+Prepare evidence for EB-1A, EB-2 NIW or O-1 on your own computer. Preview a worked example before you download anything. The free offline toolkit lets you replace fictional details with your own and export an editable Word document. Available in English, Ukrainian and Russian.
+
+[EB-1A · Request confirmation from a journal editor](eb1a-judging-en.md) · [EB-2 NIW · Separate pilot results from projections](case-niw-en.md) · [O-1 · Check dates and venues](o1-events-en.md)
+
+Explore 18 guides and 3 fictional case studies. You can also draft [expert recommendation letters](recommend-en.md) and track requests for evidence (RFEs). Your records stay on your device.
 
 **[Download ZIP](https://github.com/EliteBizTeam/eb1a-niw-o1-evidence-kit/releases/download/v1.0.0/eb1a-niw-o1-evidence-kit.zip)** to run the toolkit offline. Extract the archive and open **index.html** in your browser.
 
@@ -12,12 +16,16 @@ No account or document upload is required. Optional translation in supported ver
 
 ## Read a guide on GitHub
 
-- **EB-1A** · [Is a journal invitation enough to show I completed a peer review?](eb1a-judging-en.md)
+- **EB-1A** · [How can I document a leading or critical role?](eb1a-role-en.md)
 - **EB-2 NIW** · [How do I separate measured pilot results from projections?](niw-pilot-en.md)
-- **O-1** · [How can I verify the dates and venues on my itinerary?](o1-events-en.md)
+- **O-1** · [What should I ask my prospective employer to confirm?](o1-terms-en.md)
 - **USCIS RFE** · [How do I match each item in a Request for Evidence to my records?](rfe-en.md)
 
 ## Русский
+
+Откройте пример без скачивания программы.
+
+[EB-1A · Запрос в редакцию журнала](eb1a-judging-ru.md) · [EB-2 NIW · Как отделить результаты испытаний от прогноза](case-niw-ru.md) · [O-1 · Сверка дат и площадок проекта](o1-events-ru.md)
 
 **[Скачать ZIP](https://github.com/EliteBizTeam/eb1a-niw-o1-evidence-kit/releases/download/v1.0.0/eb1a-niw-o1-evidence-kit.zip)** · Распакуйте архив и откройте `index.html` в браузере.
 
@@ -168,6 +176,10 @@ No scans or answers are uploaded. Reloading clears the fields. Protect the files
 This preparation tool does not determine eligibility or predict a USCIS decision.
 
 ## Українська
+
+Відкрийте приклад без завантаження програми.
+
+[EB-1A · Запит до редакції журналу](eb1a-judging-uk.md) · [EB-2 NIW · Як відрізнити результати випробування від прогнозу](case-niw-uk.md) · [O-1 · Звірка дат і майданчиків проєкту](o1-events-uk.md)
 
 **[Завантажити ZIP](https://github.com/EliteBizTeam/eb1a-niw-o1-evidence-kit/releases/download/v1.0.0/eb1a-niw-o1-evidence-kit.zip)** · Розпакуйте архів і відкрийте `index.html` у браузері.
 

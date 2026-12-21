@@ -146,6 +146,8 @@ Lakebend Packaging Exchange · [Дата листа] 16 лютого 2026 рок
 
 Скопіюйте потрібний лист у новий файл. Замініть імена й назви через Ctrl+H у Word (знайдіть ім’я або назву, введіть заміну та перевірте кожен збіг). Заново опишіть свою роль, дати й результати за документами. Видаліть усі вигадані відомості та підказки. Твердження від імені організації має перевірити її уповноважений представник.
 
+Маєте результати випробування на одному підприємстві й плануєте наступний етап? [Що підготувати до розмови про EB-2 NIW](https://elitebiz-team.com/uk/services/us-visas-and-immigration/immigrant-visas/eb-2-niw/).
+
 ## Першоджерела
 
 1. [USCIS Policy Manual, Vol. 6, Part F, Ch. 5, Section D, National Interest Waiver of Job Offer](https://www.uscis.gov/policy-manual/volume-6-part-f-chapter-5)

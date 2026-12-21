@@ -146,6 +146,8 @@ Primary sources 1, 2
 
 Copy the letter you need to a new file. Use Ctrl+H in Word for names and organizations (find a name, type your own and review each match). Rewrite roles, dates and results from your records. Remove every fictional detail and prompt. An authorized representative should verify any statement made on behalf of an organization.
 
+Have results from one site and a plan to expand? [See what to bring to an EB-2 NIW discussion](https://elitebiz-team.com/en/services/us-visas-and-immigration/immigrant-visas/eb-2-niw/).
+
 ## Primary sources
 
 1. [USCIS Policy Manual, Vol. 6, Part F, Ch. 5, Section D, National Interest Waiver of Job Offer](https://www.uscis.gov/policy-manual/volume-6-part-f-chapter-5)
