@@ -55,6 +55,6 @@ These are sample requests. The relevant records depend on the facts of each case
 - [How do I ask an expert to describe my contribution in an EB-1A recommendation letter?](eb1a-reference-en.md)
 - [EB-1A · A journal review and a method for checking archival scans](case-eb1a-en.md)
 
-[Download ZIP v1.0.0](https://github.com/EliteBizTeam/eb1a-niw-o1-evidence-kit/releases/download/v1.0.0/eb1a-niw-o1-evidence-kit.zip). Extract the archive and open `index.html` in your browser.
+[Download ZIP](https://github.com/EliteBizTeam/eb1a-niw-o1-evidence-kit/releases/latest/download/eb1a-niw-o1-evidence-kit.zip). Extract the archive and open `index.html` in your browser.
 
 [All guides and case studies](README.md#english)

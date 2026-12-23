@@ -2,7 +2,7 @@
 
 [English](examples-guide.en.md) · [Русский](examples-guide.ru.md)
 
-Усі три ситуації вигадані. Розпакуйте [ZIP v1.0.0](https://github.com/EliteBizTeam/eb1a-niw-o1-evidence-kit/releases/download/v1.0.0/eb1a-niw-o1-evidence-kit.zip), відкрийте `index.html` у браузері й виберіть UK → «Мої документи» → «Мій список». Звірте кожне твердження з джерелом. Щодо правової оцінки зверніться до імміграційного адвоката США.
+Усі три ситуації вигадані. Розпакуйте [ZIP](https://github.com/EliteBizTeam/eb1a-niw-o1-evidence-kit/releases/latest/download/eb1a-niw-o1-evidence-kit.zip), відкрийте `index.html` у браузері й виберіть UK → «Мої документи» → «Мій список». Звірте кожне твердження з джерелом. Щодо правової оцінки зверніться до імміграційного адвоката США.
 
 ## EB-1A. Хто отримав командну нагороду?
 

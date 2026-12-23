@@ -160,6 +160,6 @@ Have results from one site and a plan to expand? [See what to bring to an EB-2 N
 - [EB-2 NIW · How can I check a partner’s interest in a U.S. project?](niw-project-en.md)
 - [How to organize EB-1A, O-1 and EB-2 NIW records](examples-guide.en.md)
 
-[Download ZIP v1.0.0](https://github.com/EliteBizTeam/eb1a-niw-o1-evidence-kit/releases/download/v1.0.0/eb1a-niw-o1-evidence-kit.zip). Extract the archive and open `index.html` in your browser.
+[Download ZIP](https://github.com/EliteBizTeam/eb1a-niw-o1-evidence-kit/releases/latest/download/eb1a-niw-o1-evidence-kit.zip). Extract the archive and open `index.html` in your browser.
 
 [All guides and case studies](README.md#english)

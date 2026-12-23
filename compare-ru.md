@@ -6,7 +6,7 @@
 
 **Сверка** · RU
 
-[Скачать ZIP v1.0.0](https://github.com/EliteBizTeam/eb1a-niw-o1-evidence-kit/releases/download/v1.0.0/eb1a-niw-o1-evidence-kit.zip). Распакуйте архив и откройте `index.html` в браузере.
+[Скачать ZIP](https://github.com/EliteBizTeam/eb1a-niw-o1-evidence-kit/releases/latest/download/eb1a-niw-o1-evidence-kit.zip). Распакуйте архив и откройте `index.html` в браузере.
 
 В примере поменяйте смысл даты в документе B на «Работа в организации». Вы увидите, почему сравнивать две даты напрямую нельзя. Названия должностей по-прежнему можно проверить.
 

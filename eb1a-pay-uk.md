@@ -56,6 +56,6 @@ Alex Rowan
 - [EB-1A · Як підтвердити провідну або критично важливу роль в організації?](eb1a-role-uk.md)
 - [EB-1A · Як підтвердити комерційний успіх постановки або запису?](eb1a-sales-uk.md)
 
-[Завантажити ZIP v1.0.0](https://github.com/EliteBizTeam/eb1a-niw-o1-evidence-kit/releases/download/v1.0.0/eb1a-niw-o1-evidence-kit.zip). Розпакуйте архів і відкрийте `index.html` у браузері.
+[Завантажити ZIP](https://github.com/EliteBizTeam/eb1a-niw-o1-evidence-kit/releases/latest/download/eb1a-niw-o1-evidence-kit.zip). Розпакуйте архів і відкрийте `index.html` у браузері.
 
 [Усі інструкції та навчальні справи](README.md#українська)

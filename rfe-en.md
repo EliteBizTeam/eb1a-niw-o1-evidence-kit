@@ -6,7 +6,7 @@ Read the notice in full. Check its heading, exact deadline and response instruct
 
 **RFE tracker** · EN
 
-[Download ZIP v1.0.0](https://github.com/EliteBizTeam/eb1a-niw-o1-evidence-kit/releases/download/v1.0.0/eb1a-niw-o1-evidence-kit.zip). Extract the archive and open `index.html` in your browser.
+[Download ZIP](https://github.com/EliteBizTeam/eb1a-niw-o1-evidence-kit/releases/latest/download/eb1a-niw-o1-evidence-kit.zip). Extract the archive and open `index.html` in your browser.
 
 Use Add item for additional questions in the same RFE. The issues share a deadline. Your Word file combines them into one internal plan. Do not send it to USCIS as a response. A NOID triggers separate guidance. If the deadline or request is unclear, contact a US immigration attorney promptly.
 

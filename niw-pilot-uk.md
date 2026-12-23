@@ -53,6 +53,6 @@ Jordan Lee
 - [EB-2 NIW · Чому результат на одній лінії не підтверджує прогноз для 40 заводів](case-niw-uk.md)
 - [EB-2 NIW · Як уточнити зацікавленість партнера у проєкті в США?](niw-project-uk.md)
 
-[Завантажити ZIP v1.0.0](https://github.com/EliteBizTeam/eb1a-niw-o1-evidence-kit/releases/download/v1.0.0/eb1a-niw-o1-evidence-kit.zip). Розпакуйте архів і відкрийте `index.html` у браузері.
+[Завантажити ZIP](https://github.com/EliteBizTeam/eb1a-niw-o1-evidence-kit/releases/latest/download/eb1a-niw-o1-evidence-kit.zip). Розпакуйте архів і відкрийте `index.html` у браузері.
 
 [Усі інструкції та навчальні справи](README.md#українська)

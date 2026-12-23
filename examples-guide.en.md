@@ -2,7 +2,7 @@
 
 [Русский](examples-guide.ru.md) · [Українська](examples-guide.uk.md)
 
-These examples are fictional. Extract the [ZIP v1.0.0](https://github.com/EliteBizTeam/eb1a-niw-o1-evidence-kit/releases/download/v1.0.0/eb1a-niw-o1-evidence-kit.zip), open `index.html` in a browser and choose EN → My records → My list. Check each claim against the source. Seek legal advice from a U.S. immigration attorney.
+These examples are fictional. Extract the [ZIP](https://github.com/EliteBizTeam/eb1a-niw-o1-evidence-kit/releases/latest/download/eb1a-niw-o1-evidence-kit.zip), open `index.html` in a browser and choose EN → My records → My list. Check each claim against the source. Seek legal advice from a U.S. immigration attorney.
 
 ## EB-1A. Who received the team award?
 

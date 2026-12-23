@@ -6,7 +6,7 @@ Identify what each date describes. Joining an employer and starting a new role m
 
 **Compare** · EN
 
-[Download ZIP v1.0.0](https://github.com/EliteBizTeam/eb1a-niw-o1-evidence-kit/releases/download/v1.0.0/eb1a-niw-o1-evidence-kit.zip). Extract the archive and open `index.html` in your browser.
+[Download ZIP](https://github.com/EliteBizTeam/eb1a-niw-o1-evidence-kit/releases/latest/download/eb1a-niw-o1-evidence-kit.zip). Extract the archive and open `index.html` in your browser.
 
 Change the date type in Record B to Employment. The dates now have different meanings. You can still review the job titles.
 

@@ -55,6 +55,6 @@ Casey Lane
 - [Як попросити експерта описати мій внесок у рекомендаційному листі для EB-1A?](eb1a-reference-uk.md)
 - [EB-1A · Рецензія для журналу й метод перевірки архівних сканів](case-eb1a-uk.md)
 
-[Завантажити ZIP v1.0.0](https://github.com/EliteBizTeam/eb1a-niw-o1-evidence-kit/releases/download/v1.0.0/eb1a-niw-o1-evidence-kit.zip). Розпакуйте архів і відкрийте `index.html` у браузері.
+[Завантажити ZIP](https://github.com/EliteBizTeam/eb1a-niw-o1-evidence-kit/releases/latest/download/eb1a-niw-o1-evidence-kit.zip). Розпакуйте архів і відкрийте `index.html` у браузері.
 
 [Усі інструкції та навчальні справи](README.md#українська)

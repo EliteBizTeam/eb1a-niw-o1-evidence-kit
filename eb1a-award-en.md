@@ -47,7 +47,7 @@ Signature of sender (paper copy only) ........................................
 
 ## How to download an editable Word plan
 
-- [Download ZIP v1.0.0](https://github.com/EliteBizTeam/eb1a-niw-o1-evidence-kit/releases/download/v1.0.0/eb1a-niw-o1-evidence-kit.zip). Extract the archive and open index.html in your browser.
+- [Download ZIP](https://github.com/EliteBizTeam/eb1a-niw-o1-evidence-kit/releases/latest/download/eb1a-niw-o1-evidence-kit.zip). Extract the archive and open index.html in your browser.
 - Select EN, then EB-1A guide and the topic “Award”.
 - Keep “Example” selected or choose “My situation” and answer three questions. Adding your role, date and document is optional.
 - To translate Russian or Ukrainian letter fields, set up the languages once in desktop Chrome under “How can I check?” while online. Use the translation button or enter your translation beside the original. Check names, numbers and meaning. Select “Download Word (.docx)”. You can also add details later in Word.

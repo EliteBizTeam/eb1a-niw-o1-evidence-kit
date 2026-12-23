@@ -53,6 +53,6 @@ Casey James Ellis
 - [Может ли статья о компании подтвердить публикацию обо мне для EB-1A?](eb1a-press-ru.md)
 - [Достаточно ли приглашения рецензировать статью для критерия судейства EB-1A?](eb1a-judging-ru.md)
 
-[Скачать ZIP v1.0.0](https://github.com/EliteBizTeam/eb1a-niw-o1-evidence-kit/releases/download/v1.0.0/eb1a-niw-o1-evidence-kit.zip). Распакуйте архив и откройте `index.html` в браузере.
+[Скачать ZIP](https://github.com/EliteBizTeam/eb1a-niw-o1-evidence-kit/releases/latest/download/eb1a-niw-o1-evidence-kit.zip). Распакуйте архив и откройте `index.html` в браузере.
 
 [Все инструкции и учебные дела](README.md#русский)

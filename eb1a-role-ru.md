@@ -56,6 +56,6 @@ Alex Rowan
 - [EB-1A · Как подтвердить условия отбора в ассоциацию?](eb1a-membership-ru.md)
 - [EB-1A · Как подтвердить высокое вознаграждение и с чем его сравнивать?](eb1a-pay-ru.md)
 
-[Скачать ZIP v1.0.0](https://github.com/EliteBizTeam/eb1a-niw-o1-evidence-kit/releases/download/v1.0.0/eb1a-niw-o1-evidence-kit.zip). Распакуйте архив и откройте `index.html` в браузере.
+[Скачать ZIP](https://github.com/EliteBizTeam/eb1a-niw-o1-evidence-kit/releases/latest/download/eb1a-niw-o1-evidence-kit.zip). Распакуйте архив и откройте `index.html` в браузере.
 
 [Все инструкции и учебные дела](README.md#русский)

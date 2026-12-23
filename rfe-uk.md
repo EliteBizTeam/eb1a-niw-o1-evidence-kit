@@ -6,7 +6,7 @@
 
 **Запит RFE** · UK
 
-[Завантажити ZIP v1.0.0](https://github.com/EliteBizTeam/eb1a-niw-o1-evidence-kit/releases/download/v1.0.0/eb1a-niw-o1-evidence-kit.zip). Розпакуйте архів і відкрийте `index.html` у браузері.
+[Завантажити ZIP](https://github.com/EliteBizTeam/eb1a-niw-o1-evidence-kit/releases/latest/download/eb1a-niw-o1-evidence-kit.zip). Розпакуйте архів і відкрийте `index.html` у браузері.
 
 Натисніть «Додати пункт», якщо в повідомленні кілька питань. Усі пункти мають спільний строк. Внутрішній план Word об’єднує їх в одному файлі. Не надсилайте цей план до USCIS як відповідь. Для NOID передбачено окрему підказку. Якщо строк чи зміст незрозумілі, одразу зверніться до імміграційного адвоката США.
 

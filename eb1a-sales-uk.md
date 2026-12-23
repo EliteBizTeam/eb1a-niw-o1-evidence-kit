@@ -53,6 +53,6 @@ Avery Example
 - [EB-1A · Як підтвердити високу винагороду та з чим її порівнювати?](eb1a-pay-uk.md)
 - [Чи може стаття про компанію підтвердити публікацію про мене для EB-1A?](eb1a-press-uk.md)
 
-[Завантажити ZIP v1.0.0](https://github.com/EliteBizTeam/eb1a-niw-o1-evidence-kit/releases/download/v1.0.0/eb1a-niw-o1-evidence-kit.zip). Розпакуйте архів і відкрийте `index.html` у браузері.
+[Завантажити ZIP](https://github.com/EliteBizTeam/eb1a-niw-o1-evidence-kit/releases/latest/download/eb1a-niw-o1-evidence-kit.zip). Розпакуйте архів і відкрийте `index.html` у браузері.
 
 [Усі інструкції та навчальні справи](README.md#українська)

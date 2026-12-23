@@ -168,6 +168,6 @@
 - [O-1 · Як уточнити в майбутнього роботодавця умови роботи для O-1?](o1-terms-uk.md)
 - [Як підготувати рекомендаційний лист для EB-1A, O-1 чи EB-2 NIW](recommend-uk.md)
 
-[Завантажити ZIP v1.0.0](https://github.com/EliteBizTeam/eb1a-niw-o1-evidence-kit/releases/download/v1.0.0/eb1a-niw-o1-evidence-kit.zip). Розпакуйте архів і відкрийте `index.html` у браузері.
+[Завантажити ZIP](https://github.com/EliteBizTeam/eb1a-niw-o1-evidence-kit/releases/latest/download/eb1a-niw-o1-evidence-kit.zip). Розпакуйте архів і відкрийте `index.html` у браузері.
 
 [Усі інструкції та навчальні справи](README.md#українська)

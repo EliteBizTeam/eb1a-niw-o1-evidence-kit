@@ -6,7 +6,7 @@ Describe one event. What did the person do, how does the writer know and which r
 
 **Expert letter** · EN
 
-[Download ZIP v1.0.0](https://github.com/EliteBizTeam/eb1a-niw-o1-evidence-kit/releases/download/v1.0.0/eb1a-niw-o1-evidence-kit.zip). Extract the archive and open `index.html` in your browser.
+[Download ZIP](https://github.com/EliteBizTeam/eb1a-niw-o1-evidence-kit/releases/latest/download/eb1a-niw-o1-evidence-kit.zip). Extract the archive and open `index.html` in your browser.
 
 Choose firsthand observation or independent review of records. If you have not established the basis for the letter, choose Not yet clear. You will get a request for the expert to review the work. For Russian or Ukrainian entries, set up language packs in desktop Chrome under “How can I check?” while online. Use the translation button or enter your translation beside the original. Check names, numbers and meaning before downloading. Machine translations are not certified.
 

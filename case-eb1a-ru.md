@@ -146,6 +146,6 @@
 - [EB-1A · Как подтвердить внедрение вашей разработки в другой организации?](eb1a-adoption-ru.md)
 - [Как попросить эксперта описать мой вклад в рекомендательном письме для EB-1A?](eb1a-reference-ru.md)
 
-[Скачать ZIP v1.0.0](https://github.com/EliteBizTeam/eb1a-niw-o1-evidence-kit/releases/download/v1.0.0/eb1a-niw-o1-evidence-kit.zip). Распакуйте архив и откройте `index.html` в браузере.
+[Скачать ZIP](https://github.com/EliteBizTeam/eb1a-niw-o1-evidence-kit/releases/latest/download/eb1a-niw-o1-evidence-kit.zip). Распакуйте архив и откройте `index.html` в браузере.
 
 [Все инструкции и учебные дела](README.md#русский)

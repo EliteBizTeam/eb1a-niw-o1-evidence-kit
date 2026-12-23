@@ -53,6 +53,6 @@ These are sample requests. The relevant records depend on the facts of each case
 - [Can an article about my company count as media coverage of me for EB-1A?](eb1a-press-en.md)
 - [Is a peer review invitation enough to show judging for EB-1A?](eb1a-judging-en.md)
 
-[Download ZIP v1.0.0](https://github.com/EliteBizTeam/eb1a-niw-o1-evidence-kit/releases/download/v1.0.0/eb1a-niw-o1-evidence-kit.zip). Extract the archive and open `index.html` in your browser.
+[Download ZIP](https://github.com/EliteBizTeam/eb1a-niw-o1-evidence-kit/releases/latest/download/eb1a-niw-o1-evidence-kit.zip). Extract the archive and open `index.html` in your browser.
 
 [All guides and case studies](README.md#english)

@@ -6,7 +6,7 @@
 
 **Запрос RFE** · RU
 
-[Скачать ZIP v1.0.0](https://github.com/EliteBizTeam/eb1a-niw-o1-evidence-kit/releases/download/v1.0.0/eb1a-niw-o1-evidence-kit.zip). Распакуйте архив и откройте `index.html` в браузере.
+[Скачать ZIP](https://github.com/EliteBizTeam/eb1a-niw-o1-evidence-kit/releases/latest/download/eb1a-niw-o1-evidence-kit.zip). Распакуйте архив и откройте `index.html` в браузере.
 
 Нажмите «Добавить пункт», если в уведомлении несколько вопросов. У всех пунктов общий срок. Внутренний план Word объединяет их в одном файле. Его нельзя отправлять в USCIS в качестве ответа. Для NOID предусмотрена отдельная подсказка. Если срок или содержание непонятны, сразу обратитесь к иммиграционному адвокату США.
 

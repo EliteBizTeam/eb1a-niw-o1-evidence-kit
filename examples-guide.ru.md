@@ -2,7 +2,7 @@
 
 [English](examples-guide.en.md) · [Українська](examples-guide.uk.md)
 
-Все три ситуации вымышлены. Распакуйте [ZIP v1.0.0](https://github.com/EliteBizTeam/eb1a-niw-o1-evidence-kit/releases/download/v1.0.0/eb1a-niw-o1-evidence-kit.zip), откройте `index.html` в браузере и выберите RU → «Мои документы» → «Мой список». Для каждой записи проверьте, что подтверждает источник. За правовой оценкой обратитесь к иммиграционному адвокату США.
+Все три ситуации вымышлены. Распакуйте [ZIP](https://github.com/EliteBizTeam/eb1a-niw-o1-evidence-kit/releases/latest/download/eb1a-niw-o1-evidence-kit.zip), откройте `index.html` в браузере и выберите RU → «Мои документы» → «Мой список». Для каждой записи проверьте, что подтверждает источник. За правовой оценкой обратитесь к иммиграционному адвокату США.
 
 ## EB-1A. Кто получил командную премию?
 

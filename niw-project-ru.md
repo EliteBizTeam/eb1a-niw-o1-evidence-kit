@@ -53,6 +53,6 @@ Alex Morgan
 - [EB-2 NIW · Почему результат на одной линии не подтверждает прогноз для 40 заводов](case-niw-ru.md)
 - [EB-2 NIW · Как проверить результат пилотного проекта отдельно от прогноза?](niw-pilot-ru.md)
 
-[Скачать ZIP v1.0.0](https://github.com/EliteBizTeam/eb1a-niw-o1-evidence-kit/releases/download/v1.0.0/eb1a-niw-o1-evidence-kit.zip). Распакуйте архив и откройте `index.html` в браузере.
+[Скачать ZIP](https://github.com/EliteBizTeam/eb1a-niw-o1-evidence-kit/releases/latest/download/eb1a-niw-o1-evidence-kit.zip). Распакуйте архив и откройте `index.html` в браузере.
 
 [Все инструкции и учебные дела](README.md#русский)

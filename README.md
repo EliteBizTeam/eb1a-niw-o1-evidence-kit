@@ -1,5 +1,7 @@
 <a href="https://elitebiz-team.com/"><img src="elite-biz-team.svg" width="270" alt="Elite Biz Team · Consulting Experts"></a>
 
+<a href="https://buildforpeople.dev/p/eb1a-niw-o1-evidence-kit"><img src="buildforpeople.svg" width="190" height="36" alt="Evidence Kit listed on BuildForPeople"></a>
+
 # EB-1A, EB-2 NIW & O-1 evidence toolkit · Elite Biz Team
 
 [English](#english) · [Русский](#русский) · [Українська](#українська)
@@ -10,7 +12,7 @@ Prepare evidence for EB-1A, EB-2 NIW or O-1 on your own computer. Preview a work
 
 Explore 18 guides and 3 fictional case studies. You can also draft [expert recommendation letters](recommend-en.md) and track requests for evidence (RFEs). Your records stay on your device.
 
-**[Download ZIP](https://github.com/EliteBizTeam/eb1a-niw-o1-evidence-kit/releases/download/v1.0.0/eb1a-niw-o1-evidence-kit.zip)** to run the toolkit offline. Extract the archive and open **index.html** in your browser.
+**[Download ZIP](https://github.com/EliteBizTeam/eb1a-niw-o1-evidence-kit/releases/download/v1.0.1/eb1a-niw-o1-evidence-kit.zip)** to run the toolkit offline. Extract the archive and open **index.html** in your browser.
 
 No account or document upload is required. Optional translation in supported versions of Chrome may require a language pack first. Review every translation and draft before use. This independent educational project provides no legal advice or eligibility decisions.
 
@@ -27,7 +29,7 @@ No account or document upload is required. Optional translation in supported ver
 
 [EB-1A · Запрос в редакцию журнала](eb1a-judging-ru.md) · [EB-2 NIW · Как отделить результаты испытаний от прогноза](case-niw-ru.md) · [O-1 · Сверка дат и площадок проекта](o1-events-ru.md)
 
-**[Скачать ZIP](https://github.com/EliteBizTeam/eb1a-niw-o1-evidence-kit/releases/download/v1.0.0/eb1a-niw-o1-evidence-kit.zip)** · Распакуйте архив и откройте `index.html` в браузере.
+**[Скачать ZIP](https://github.com/EliteBizTeam/eb1a-niw-o1-evidence-kit/releases/download/v1.0.1/eb1a-niw-o1-evidence-kit.zip)** · Распакуйте архив и откройте `index.html` в браузере.
 
 Бесплатный инструмент Elite Biz Team помогает подготовить [рекомендательное письмо для EB-1A](recommend-ru.md), [проверить результаты проекта для EB-2 NIW](niw-pilot-ru.md), [сверить график для O-1](o1-events-ru.md) и [разобрать запрос доказательств USCIS](rfe-ru.md). Выберите язык документа отдельно от языка интерфейса и сохраните редактируемый файл Word.
 
@@ -54,7 +56,7 @@ No account or document upload is required. Optional translation in supported ver
 
 **Как получить подтверждение для EB-1A?** Допустим, за проект наградили ваше бюро. В каталоге вы указаны как автор. Разбор поможет выяснить, подтверждает ли документ именно ваше награждение, и составить запрос организатору на выбранном языке.
 
-1. [Скачать ZIP v1.0.0](https://github.com/EliteBizTeam/eb1a-niw-o1-evidence-kit/releases/download/v1.0.0/eb1a-niw-o1-evidence-kit.zip). Распакуйте архив и откройте **index.html** на компьютере. Если нужен перевод, откройте **Как проверить?** вверху страницы в поддерживаемой версии Chrome. Один раз подготовьте нужные языки и дождитесь загрузки пакетов, пока есть интернет. Теперь можно отключиться от сети.
+1. [Скачать ZIP v1.0.1](https://github.com/EliteBizTeam/eb1a-niw-o1-evidence-kit/releases/download/v1.0.1/eb1a-niw-o1-evidence-kit.zip). Распакуйте архив и откройте **index.html** на компьютере. Если нужен перевод, откройте **Как проверить?** вверху страницы в поддерживаемой версии Chrome. Один раз подготовьте нужные языки и дождитесь загрузки пакетов, пока есть интернет. Теперь можно отключиться от сети.
 2. Выберите **RU** и тему. Сравните пример с вашим документом, нажмите **Моя ситуация** и ответьте на три вопроса. Если факта нет в документе, выберите «Пока не знаю».
 3. В разделе **Подставить мои данные в письмо** заполните нужные поля. Можно оставить их пустыми. Если перевод недоступен, впишите перевод рядом с оригиналом. Перед скачиванием сверьте имена, числа и смысл с документами.
 4. Выберите **Скачать Word (.docx)** для всего разбора или **Только письмо в Word** для редактирования письма. В разборе EB-1A после запроса есть проверка ответа и дальнейшие действия. Замените подсказки в скобках через Ctrl+H в Word. Приложение ничего не отправляет.
@@ -128,7 +130,7 @@ Set the interface language with **RU / EN / UK**. Choose **Document language** f
 
 **How do I request evidence for EB-1A?** If the winner list names your firm and the project catalog credits you as the designer, start by checking whether the award record names you as a recipient. The toolkit helps you draft a request for the original record.
 
-1. [Download ZIP v1.0.0](https://github.com/EliteBizTeam/eb1a-niw-o1-evidence-kit/releases/download/v1.0.0/eb1a-niw-o1-evidence-kit.zip). Extract the archive and open **index.html** on your computer. For translation, use a supported desktop version of Chrome. Open **How can I check?** at the top of the page and set up your languages once while online. Wait for the language packs to download before disconnecting.
+1. [Download ZIP v1.0.1](https://github.com/EliteBizTeam/eb1a-niw-o1-evidence-kit/releases/download/v1.0.1/eb1a-niw-o1-evidence-kit.zip). Extract the archive and open **index.html** on your computer. For translation, use a supported desktop version of Chrome. Open **How can I check?** at the top of the page and set up your languages once while online. Wait for the language packs to download before disconnecting.
 2. Choose **EN**, a topic and **My situation**. Answer three questions using only what the record says.
 3. Open **Fill in my letter** and add any details you need. All fields are optional. If translation is unavailable, enter the translation beside the original. Check names, numbers and meaning against your records before downloading.
 4. Select **Download Word (.docx)** for the full review or **Letter only in Word** to edit the letter separately. The EB-1A review adds steps for checking the reply and following up. Replace prompts using Ctrl+H in Word. The app does not send anything.
@@ -181,7 +183,7 @@ This preparation tool does not determine eligibility or predict a USCIS decision
 
 [EB-1A · Запит до редакції журналу](eb1a-judging-uk.md) · [EB-2 NIW · Як відрізнити результати випробування від прогнозу](case-niw-uk.md) · [O-1 · Звірка дат і майданчиків проєкту](o1-events-uk.md)
 
-**[Завантажити ZIP](https://github.com/EliteBizTeam/eb1a-niw-o1-evidence-kit/releases/download/v1.0.0/eb1a-niw-o1-evidence-kit.zip)** · Розпакуйте архів і відкрийте `index.html` у браузері.
+**[Завантажити ZIP](https://github.com/EliteBizTeam/eb1a-niw-o1-evidence-kit/releases/download/v1.0.1/eb1a-niw-o1-evidence-kit.zip)** · Розпакуйте архів і відкрийте `index.html` у браузері.
 
 Безкоштовний інструмент Elite Biz Team допомагає підготувати [рекомендаційний лист для EB-1A](recommend-uk.md), [перевірити результати проєкту для EB-2 NIW](niw-pilot-uk.md), [звірити графік для O-1](o1-events-uk.md) і [розібрати запит доказів USCIS](rfe-uk.md). Виберіть мову документа окремо від мови інтерфейсу та збережіть файл Word для редагування.
 
@@ -208,7 +210,7 @@ This preparation tool does not determine eligibility or predict a USCIS decision
 
 **Як отримати підтвердження для EB-1A?** Якщо нагороду присудили бюро, а в каталозі ви вказані як автор проєкту, з’ясуйте, чи є ви серед лауреатів. Інструмент допоможе скласти запит до організатора обраною мовою.
 
-1. [Завантажити ZIP v1.0.0](https://github.com/EliteBizTeam/eb1a-niw-o1-evidence-kit/releases/download/v1.0.0/eb1a-niw-o1-evidence-kit.zip). Розпакуйте архів і відкрийте **index.html** на комп’ютері. Якщо потрібен переклад, відкрийте **Як перевірити?** вгорі сторінки в підтримуваній версії Chrome. Один раз підготуйте потрібні мови й дочекайтеся завантаження пакетів, поки є інтернет. Тепер можна від’єднатися від мережі.
+1. [Завантажити ZIP v1.0.1](https://github.com/EliteBizTeam/eb1a-niw-o1-evidence-kit/releases/download/v1.0.1/eb1a-niw-o1-evidence-kit.zip). Розпакуйте архів і відкрийте **index.html** на комп’ютері. Якщо потрібен переклад, відкрийте **Як перевірити?** вгорі сторінки в підтримуваній версії Chrome. Один раз підготуйте потрібні мови й дочекайтеся завантаження пакетів, поки є інтернет. Тепер можна від’єднатися від мережі.
 2. Виберіть **UK**, тему та **Моя ситуація**. Дайте відповіді на три запитання, спираючись на документ.
 3. У розділі **Підставити мої дані в лист** заповніть потрібні поля. Можна залишити їх порожніми. Якщо переклад недоступний, впишіть переклад поруч з оригіналом. Перед завантаженням звірте імена, числа та зміст із документами.
 4. Виберіть **Завантажити Word (.docx)** для всього розбору або **Лише лист у Word** для редагування листа. Після запиту в розборі EB-1A є перевірка відповіді й подальші дії. Замініть підказки в дужках через Ctrl+H у Word. Застосунок нічого не надсилає.
@@ -265,9 +267,9 @@ Optional developer check with Node.js 22 or later — run `node offline.cjs` fro
 
 ## Verified download
 
-[Release v1.0.0](https://github.com/EliteBizTeam/eb1a-niw-o1-evidence-kit/releases/tag/v1.0.0) · SHA-256 of `eb1a-niw-o1-evidence-kit.zip`
+[Release v1.0.1](https://github.com/EliteBizTeam/eb1a-niw-o1-evidence-kit/releases/tag/v1.0.1) · SHA-256 of `eb1a-niw-o1-evidence-kit.zip`
 
-`0213ca3cb324c987ff64ac3c365b089c8fe198adc464e3ae3a726cf90eeb4562`
+`7762622c79a4cc1591a4494d0f199839065ae9c35a5ee19c35cb4ecf671f58fa`
 
 ## Rights
 
@@ -300,6 +302,6 @@ category · role · date (YYYY-MM-DD) · source · confirmation
 
 ## Elite Biz Team · Контакты / Contact / Контакти
 
-+1 (805) 795-8019 · [WhatsApp](https://wa.me/18057958019) · [Telegram](https://t.me/EliteBizTeamUS) · [info@elitebiz-team.com](mailto:info@elitebiz-team.com)
+[+1 (805) 795-8019](tel:+18057958019) · [WhatsApp](https://wa.me/18057958019) · [Telegram](https://t.me/EliteBizTeamUS) · [info@elitebiz-team.com](mailto:info@elitebiz-team.com)
 
 [Elite Biz Team](https://elitebiz-team.com/) · [Контакты](https://elitebiz-team.com/contact-us/) · [Contact us](https://elitebiz-team.com/en/contact-us/) · [Контакти](https://elitebiz-team.com/uk/contact-us/)

@@ -53,6 +53,6 @@ These are sample requests. The relevant records depend on the facts of each case
 - [O-1 · How do I verify dates and venues for my O-1 itinerary?](o1-events-en.md)
 - [O-1 · O-1A for a machine vision engineer](case-o1-en.md)
 
-[Download ZIP v1.0.0](https://github.com/EliteBizTeam/eb1a-niw-o1-evidence-kit/releases/download/v1.0.0/eb1a-niw-o1-evidence-kit.zip). Extract the archive and open `index.html` in your browser.
+[Download ZIP](https://github.com/EliteBizTeam/eb1a-niw-o1-evidence-kit/releases/latest/download/eb1a-niw-o1-evidence-kit.zip). Extract the archive and open `index.html` in your browser.
 
 [All guides and case studies](README.md#english)

@@ -160,6 +160,6 @@ Lakebend Packaging Exchange · [Дата листа] 16 лютого 2026 рок
 - [EB-2 NIW · Як уточнити зацікавленість партнера у проєкті в США?](niw-project-uk.md)
 - [Як скласти список документів для EB-1A, O-1 та EB-2 NIW](examples-guide.uk.md)
 
-[Завантажити ZIP v1.0.0](https://github.com/EliteBizTeam/eb1a-niw-o1-evidence-kit/releases/download/v1.0.0/eb1a-niw-o1-evidence-kit.zip). Розпакуйте архів і відкрийте `index.html` у браузері.
+[Завантажити ZIP](https://github.com/EliteBizTeam/eb1a-niw-o1-evidence-kit/releases/latest/download/eb1a-niw-o1-evidence-kit.zip). Розпакуйте архів і відкрийте `index.html` у браузері.
 
 [Усі інструкції та навчальні справи](README.md#українська)
